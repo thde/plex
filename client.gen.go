@@ -4,6 +4,7 @@
 package plex
 
 import (
+	"bytes"
 	"context"
 	"encoding/json"
 	"fmt"
@@ -226,6 +227,186 @@ func (e MediaContainerWithPlaylistMetadataMediaContainerMetadataPlaylistType) Va
 	}
 }
 
+// Defines values for MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition.
+const (
+	Equal    MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition = "equal"
+	NotEqual MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition = "notEqual"
+)
+
+// Valid indicates whether the value is a known member of the MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition enum.
+func (e MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition) Valid() bool {
+	switch e {
+	case Equal:
+		return true
+	case NotEqual:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MediaContainerWithServerSettingsMediaContainerSettingLimitationType.
+const (
+	Hardware MediaContainerWithServerSettingsMediaContainerSettingLimitationType = "hardware"
+	PlexPass MediaContainerWithServerSettingsMediaContainerSettingLimitationType = "plexPass"
+	SignIn   MediaContainerWithServerSettingsMediaContainerSettingLimitationType = "signIn"
+)
+
+// Valid indicates whether the value is a known member of the MediaContainerWithServerSettingsMediaContainerSettingLimitationType enum.
+func (e MediaContainerWithServerSettingsMediaContainerSettingLimitationType) Valid() bool {
+	switch e {
+	case Hardware:
+		return true
+	case PlexPass:
+		return true
+	case SignIn:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MediaContainerWithServerSettingsMediaContainerSettingElementType.
+const (
+	MediaContainerWithServerSettingsMediaContainerSettingElementTypeBool   MediaContainerWithServerSettingsMediaContainerSettingElementType = "bool"
+	MediaContainerWithServerSettingsMediaContainerSettingElementTypeDouble MediaContainerWithServerSettingsMediaContainerSettingElementType = "double"
+	MediaContainerWithServerSettingsMediaContainerSettingElementTypeInt    MediaContainerWithServerSettingsMediaContainerSettingElementType = "int"
+	MediaContainerWithServerSettingsMediaContainerSettingElementTypeRange  MediaContainerWithServerSettingsMediaContainerSettingElementType = "range"
+	MediaContainerWithServerSettingsMediaContainerSettingElementTypeText   MediaContainerWithServerSettingsMediaContainerSettingElementType = "text"
+)
+
+// Valid indicates whether the value is a known member of the MediaContainerWithServerSettingsMediaContainerSettingElementType enum.
+func (e MediaContainerWithServerSettingsMediaContainerSettingElementType) Valid() bool {
+	switch e {
+	case MediaContainerWithServerSettingsMediaContainerSettingElementTypeBool:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingElementTypeDouble:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingElementTypeInt:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingElementTypeRange:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingElementTypeText:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MediaContainerWithServerSettingsMediaContainerSettingGroup.
+const (
+	Butler     MediaContainerWithServerSettingsMediaContainerSettingGroup = "butler"
+	Channels   MediaContainerWithServerSettingsMediaContainerSettingGroup = "channels"
+	Dlna       MediaContainerWithServerSettingsMediaContainerSettingGroup = "dlna"
+	Extras     MediaContainerWithServerSettingsMediaContainerSettingGroup = "extras"
+	General    MediaContainerWithServerSettingsMediaContainerSettingGroup = "general"
+	Library    MediaContainerWithServerSettingsMediaContainerSettingGroup = "library"
+	Network    MediaContainerWithServerSettingsMediaContainerSettingGroup = "network"
+	Transcoder MediaContainerWithServerSettingsMediaContainerSettingGroup = "transcoder"
+)
+
+// Valid indicates whether the value is a known member of the MediaContainerWithServerSettingsMediaContainerSettingGroup enum.
+func (e MediaContainerWithServerSettingsMediaContainerSettingGroup) Valid() bool {
+	switch e {
+	case Butler:
+		return true
+	case Channels:
+		return true
+	case Dlna:
+		return true
+	case Extras:
+		return true
+	case General:
+		return true
+	case Library:
+		return true
+	case Network:
+		return true
+	case Transcoder:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MediaContainerWithServerSettingsMediaContainerSettingRangeElementType.
+const (
+	MediaContainerWithServerSettingsMediaContainerSettingRangeElementTypeDouble MediaContainerWithServerSettingsMediaContainerSettingRangeElementType = "double"
+	MediaContainerWithServerSettingsMediaContainerSettingRangeElementTypeInt    MediaContainerWithServerSettingsMediaContainerSettingRangeElementType = "int"
+)
+
+// Valid indicates whether the value is a known member of the MediaContainerWithServerSettingsMediaContainerSettingRangeElementType enum.
+func (e MediaContainerWithServerSettingsMediaContainerSettingRangeElementType) Valid() bool {
+	switch e {
+	case MediaContainerWithServerSettingsMediaContainerSettingRangeElementTypeDouble:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingRangeElementTypeInt:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MediaContainerWithServerSettingsMediaContainerSettingType.
+const (
+	MediaContainerWithServerSettingsMediaContainerSettingTypeBool   MediaContainerWithServerSettingsMediaContainerSettingType = "bool"
+	MediaContainerWithServerSettingsMediaContainerSettingTypeDouble MediaContainerWithServerSettingsMediaContainerSettingType = "double"
+	MediaContainerWithServerSettingsMediaContainerSettingTypeInt    MediaContainerWithServerSettingsMediaContainerSettingType = "int"
+	MediaContainerWithServerSettingsMediaContainerSettingTypeList   MediaContainerWithServerSettingsMediaContainerSettingType = "list"
+	MediaContainerWithServerSettingsMediaContainerSettingTypeRange  MediaContainerWithServerSettingsMediaContainerSettingType = "range"
+	MediaContainerWithServerSettingsMediaContainerSettingTypeText   MediaContainerWithServerSettingsMediaContainerSettingType = "text"
+)
+
+// Valid indicates whether the value is a known member of the MediaContainerWithServerSettingsMediaContainerSettingType enum.
+func (e MediaContainerWithServerSettingsMediaContainerSettingType) Valid() bool {
+	switch e {
+	case MediaContainerWithServerSettingsMediaContainerSettingTypeBool:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingTypeDouble:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingTypeInt:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingTypeList:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingTypeRange:
+		return true
+	case MediaContainerWithServerSettingsMediaContainerSettingTypeText:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MediaContainerWithSettingErrorsMediaContainerErrorReason.
+const (
+	InvalidBody     MediaContainerWithSettingErrorsMediaContainerErrorReason = "invalidBody"
+	Limited         MediaContainerWithSettingErrorsMediaContainerErrorReason = "limited"
+	TypeMismatch    MediaContainerWithSettingErrorsMediaContainerErrorReason = "typeMismatch"
+	UnknownSetting  MediaContainerWithSettingErrorsMediaContainerErrorReason = "unknownSetting"
+	ValueNotAllowed MediaContainerWithSettingErrorsMediaContainerErrorReason = "valueNotAllowed"
+	WriteFailed     MediaContainerWithSettingErrorsMediaContainerErrorReason = "writeFailed"
+)
+
+// Valid indicates whether the value is a known member of the MediaContainerWithSettingErrorsMediaContainerErrorReason enum.
+func (e MediaContainerWithSettingErrorsMediaContainerErrorReason) Valid() bool {
+	switch e {
+	case InvalidBody:
+		return true
+	case Limited:
+		return true
+	case TypeMismatch:
+		return true
+	case UnknownSetting:
+		return true
+	case ValueNotAllowed:
+		return true
+	case WriteFailed:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for MediaContainerWithSettingsMediaContainerSettingType.
 const (
 	MediaContainerWithSettingsMediaContainerSettingTypeBool   MediaContainerWithSettingsMediaContainerSettingType = "bool"
@@ -337,6 +518,87 @@ func (e MetadataAgentProviderAgentType) Valid() bool {
 	case Contributor:
 		return true
 	case Primary:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MyPlexAccountMappingError.
+const (
+	Badauth      MyPlexAccountMappingError = "badauth"
+	Doublenat    MyPlexAccountMappingError = "doublenat"
+	Empty        MyPlexAccountMappingError = ""
+	Jumboframes  MyPlexAccountMappingError = "jumboframes"
+	Myplexgone   MyPlexAccountMappingError = "myplexgone"
+	Publisherror MyPlexAccountMappingError = "publisherror"
+	Unreachable  MyPlexAccountMappingError = "unreachable"
+)
+
+// Valid indicates whether the value is a known member of the MyPlexAccountMappingError enum.
+func (e MyPlexAccountMappingError) Valid() bool {
+	switch e {
+	case Badauth:
+		return true
+	case Doublenat:
+		return true
+	case Empty:
+		return true
+	case Jumboframes:
+		return true
+	case Myplexgone:
+		return true
+	case Publisherror:
+		return true
+	case Unreachable:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MyPlexAccountMappingState.
+const (
+	MyPlexAccountMappingStateFailed  MyPlexAccountMappingState = "failed"
+	MyPlexAccountMappingStateMapped  MyPlexAccountMappingState = "mapped"
+	MyPlexAccountMappingStateUnknown MyPlexAccountMappingState = "unknown"
+	MyPlexAccountMappingStateWaiting MyPlexAccountMappingState = "waiting"
+)
+
+// Valid indicates whether the value is a known member of the MyPlexAccountMappingState enum.
+func (e MyPlexAccountMappingState) Valid() bool {
+	switch e {
+	case MyPlexAccountMappingStateFailed:
+		return true
+	case MyPlexAccountMappingStateMapped:
+		return true
+	case MyPlexAccountMappingStateUnknown:
+		return true
+	case MyPlexAccountMappingStateWaiting:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MyPlexAccountSignInState.
+const (
+	MyPlexAccountSignInStateInvalid MyPlexAccountSignInState = "invalid"
+	MyPlexAccountSignInStateNone    MyPlexAccountSignInState = "none"
+	MyPlexAccountSignInStateOk      MyPlexAccountSignInState = "ok"
+	MyPlexAccountSignInStateUnknown MyPlexAccountSignInState = "unknown"
+)
+
+// Valid indicates whether the value is a known member of the MyPlexAccountSignInState enum.
+func (e MyPlexAccountSignInState) Valid() bool {
+	switch e {
+	case MyPlexAccountSignInStateInvalid:
+		return true
+	case MyPlexAccountSignInStateNone:
+		return true
+	case MyPlexAccountSignInStateOk:
+		return true
+	case MyPlexAccountSignInStateUnknown:
 		return true
 	default:
 		return false
@@ -736,6 +998,24 @@ func (e PostResponses200MediaContainerType) Valid() bool {
 	}
 }
 
+// Defines values for PreferenceSettingsGetSlashParamsIncludeMeta.
+const (
+	PreferenceSettingsGetSlashParamsIncludeMetaN0 PreferenceSettingsGetSlashParamsIncludeMeta = 0
+	PreferenceSettingsGetSlashParamsIncludeMetaN1 PreferenceSettingsGetSlashParamsIncludeMeta = 1
+)
+
+// Valid indicates whether the value is a known member of the PreferenceSettingsGetSlashParamsIncludeMeta enum.
+func (e PreferenceSettingsGetSlashParamsIncludeMeta) Valid() bool {
+	switch e {
+	case PreferenceSettingsGetSlashParamsIncludeMetaN0:
+		return true
+	case PreferenceSettingsGetSlashParamsIncludeMetaN1:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for TimelinePostSlashParamsState.
 const (
 	TimelinePostSlashParamsStateBuffering TimelinePostSlashParamsState = "buffering"
@@ -806,6 +1086,7 @@ const (
 	ButlerDeleteTaskParamsTaskButlerTaskGenerateVoiceActivity  ButlerDeleteTaskParamsTask = "ButlerTaskGenerateVoiceActivity"
 	ButlerDeleteTaskParamsTaskCleanOldBundles                  ButlerDeleteTaskParamsTask = "CleanOldBundles"
 	ButlerDeleteTaskParamsTaskCleanOldCacheFiles               ButlerDeleteTaskParamsTask = "CleanOldCacheFiles"
+	ButlerDeleteTaskParamsTaskCleanOldTempFiles                ButlerDeleteTaskParamsTask = "CleanOldTempFiles"
 	ButlerDeleteTaskParamsTaskDeepMediaAnalysis                ButlerDeleteTaskParamsTask = "DeepMediaAnalysis"
 	ButlerDeleteTaskParamsTaskGarbageCollectBlobs              ButlerDeleteTaskParamsTask = "GarbageCollectBlobs"
 	ButlerDeleteTaskParamsTaskGarbageCollectLibraryMedia       ButlerDeleteTaskParamsTask = "GarbageCollectLibraryMedia"
@@ -840,6 +1121,8 @@ func (e ButlerDeleteTaskParamsTask) Valid() bool {
 	case ButlerDeleteTaskParamsTaskCleanOldBundles:
 		return true
 	case ButlerDeleteTaskParamsTaskCleanOldCacheFiles:
+		return true
+	case ButlerDeleteTaskParamsTaskCleanOldTempFiles:
 		return true
 	case ButlerDeleteTaskParamsTaskDeepMediaAnalysis:
 		return true
@@ -884,6 +1167,7 @@ const (
 	ButlerPostTaskParamsTaskButlerTaskGenerateVoiceActivity  ButlerPostTaskParamsTask = "ButlerTaskGenerateVoiceActivity"
 	ButlerPostTaskParamsTaskCleanOldBundles                  ButlerPostTaskParamsTask = "CleanOldBundles"
 	ButlerPostTaskParamsTaskCleanOldCacheFiles               ButlerPostTaskParamsTask = "CleanOldCacheFiles"
+	ButlerPostTaskParamsTaskCleanOldTempFiles                ButlerPostTaskParamsTask = "CleanOldTempFiles"
 	ButlerPostTaskParamsTaskDeepMediaAnalysis                ButlerPostTaskParamsTask = "DeepMediaAnalysis"
 	ButlerPostTaskParamsTaskGarbageCollectBlobs              ButlerPostTaskParamsTask = "GarbageCollectBlobs"
 	ButlerPostTaskParamsTaskGarbageCollectLibraryMedia       ButlerPostTaskParamsTask = "GarbageCollectLibraryMedia"
@@ -918,6 +1202,8 @@ func (e ButlerPostTaskParamsTask) Valid() bool {
 	case ButlerPostTaskParamsTaskCleanOldBundles:
 		return true
 	case ButlerPostTaskParamsTaskCleanOldCacheFiles:
+		return true
+	case ButlerPostTaskParamsTaskCleanOldTempFiles:
 		return true
 	case ButlerPostTaskParamsTaskDeepMediaAnalysis:
 		return true
@@ -5978,6 +6264,289 @@ type MediaContainerWithPlaylistMetadata_MediaContainer struct {
 	AdditionalProperties map[string]interface{} `json:"-"`
 }
 
+// MediaContainerWithServerSettings defines model for mediaContainerWithServerSettings.
+type MediaContainerWithServerSettings struct {
+	MediaContainer struct {
+		// Meta What a setting can be, present only when `includeMeta` was asked for. Each closed set a client has to understand is listed once: the groups and categories the caller has settings in, every type a value can have, every flag a setting can carry, every condition a `DependsOn` rule can have, and every type a `Limitation` can have, with the reason for it.
+		Meta struct {
+			// Category The categories the caller has settings in, in the order they first turn up among the settings. There is no parameter asking for a category; a client gathers or finds settings by their `category`.
+			Category []struct {
+				// Label A name for the category a settings UI can show, in the language the request asked for
+				Label string `json:"label,omitempty,omitzero"`
+
+				// Value The category, as a setting's `category` names it
+				Value string `json:"value,omitempty,omitzero"`
+			} `json:"Category,omitempty,omitzero"`
+			DependencyCondition []struct {
+				// Value A condition a setting's `DependsOn` rule can have
+				Value string `json:"value,omitempty,omitzero"`
+			} `json:"DependencyCondition,omitempty,omitzero"`
+			Flag []struct {
+				// Value A flag a setting's `Flags` can carry
+				Value string `json:"value,omitempty,omitzero"`
+			} `json:"Flag,omitempty,omitzero"`
+			Group []struct {
+				// Label A name for the group a settings UI can show, in the language the request asked for
+				Label string `json:"label,omitempty,omitzero"`
+
+				// Value The group, as a setting's `group` names it and the `group` parameter asks for it
+				Value string `json:"value,omitempty,omitzero"`
+			} `json:"Group,omitempty,omitzero"`
+
+			// LimitationType Every type a setting's `Limitation` can have, whether or not anything is limited just now.
+			LimitationType []struct {
+				// Label The reason to show a setting disabled for, in the language the request asked for
+				Label string `json:"label,omitempty,omitzero"`
+
+				// Value A type a setting's `Limitation` can have
+				Value string `json:"value,omitempty,omitzero"`
+			} `json:"LimitationType,omitempty,omitzero"`
+			ValueType []struct {
+				// ElementType The types the entries of a list can have. Present only for `list`.
+				ElementType []struct {
+					// Value A type a list's `elementType` can be
+					Value string `json:"value,omitempty,omitzero"`
+				} `json:"ElementType,omitempty,omitzero"`
+
+				// RangeElementType The types both ends of a range can be. Present only for `range`.
+				RangeElementType []struct {
+					// Value A type a setting's `rangeElementType` can be
+					Value string `json:"value,omitempty,omitzero"`
+				} `json:"RangeElementType,omitempty,omitzero"`
+
+				// Value A type a setting's `type` can be
+				Value string `json:"value,omitempty,omitzero"`
+			} `json:"ValueType,omitempty,omitzero"`
+		} `json:"Meta,omitempty,omitzero"`
+		Setting []struct {
+			// DependsOn The rules the setting only applies under, every one of which has to hold, for a settings UI to disable or hide it while they do not and to follow them as the settings they name change. A rule holds when the setting it names has a value in force (its `value`, or its `defaultValue` when it has none) that meets the rule's condition, that setting has no `Limitation`, and that setting's own rules hold. A setting has at most three rules, a chain of them is at most three links long, and a chain never comes back round to where it started. Every setting a rule names is one the caller is sent, though it can be in another group, so a client narrowing by `group` may need to ask for it by its id. Absent when the setting applies whatever other settings hold.
+			DependsOn []struct {
+				// Condition How the two have to compare for the rule to hold. Absent means `equal`.
+				Condition MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition `json:"condition,omitempty,omitzero"`
+
+				// ID The setting the rule names, which is never a list or a range
+				ID string `json:"id"`
+
+				// Value The value the rule compares that setting's value in force with
+				Value MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value `json:"value"`
+			} `json:"DependsOn,omitempty,omitzero"`
+
+			// Enum The only values the setting accepts, unless `acceptsUnlistedValues` makes them presets. Absent when it accepts any value of its type. On a list they are what each entry may hold, and on a range what either end may be.
+			Enum []struct {
+				// Label A user-friendly name for the value, in the language the request asked for. A value declared without one is labelled with the value itself.
+				Label string `json:"label"`
+
+				// Value A value the setting accepts
+				Value MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value `json:"value"`
+			} `json:"Enum,omitempty,omitzero"`
+
+			// Flags How a client is expected to present the setting. Only the flags that are set appear, and the object is absent when none are.
+			Flags struct {
+				// Advanced The setting is one few people need to change, normally shown only when asked for
+				Advanced bool `json:"advanced,omitempty,omitzero"`
+
+				// Hidden The setting is not meant to be shown in a settings UI at all
+				Hidden bool `json:"hidden,omitempty,omitzero"`
+
+				// PlexPass The setting is part of Plex Pass, which a settings UI can badge it as. Without the Plex Pass features it needs, it is sent with a `plexPass` `Limitation`, or a `signIn` one while the server is signed out.
+				PlexPass bool `json:"plexPass,omitempty,omitzero"`
+			} `json:"Flags,omitempty,omitzero"`
+
+			// Item The entries of a list, in the list's order. Present only for a list.
+			Item []struct {
+				// DefaultValue The value the entry holds when none has been chosen
+				DefaultValue MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue `json:"defaultValue,omitempty,omitzero"`
+
+				// ID The entry's identifier, which stays the same whatever position it holds
+				ID string `json:"id,omitempty,omitzero"`
+
+				// Label A user-friendly name for the entry, in the language the request asked for
+				Label string `json:"label,omitempty,omitzero"`
+
+				// Summary A description of the entry, in the language the request asked for
+				Summary string `json:"summary,omitempty,omitzero"`
+
+				// Value The value the entry holds, of the list's `elementType`
+				Value MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value `json:"value,omitempty,omitzero"`
+			} `json:"Item,omitempty,omitzero"`
+
+			// Limitation What keeps the setting from being of use on this server just now, for a settings UI to show it disabled and badged with. `Meta` gives the reason to show for each type. `PATCH /:/settings` turns down a change to a limited setting, and no `DependsOn` rule naming it holds. While the server is not signed in, a setting that needs the server signed in, or the Plex Pass features it lacks, is limited by `signIn`. Absent when nothing limits the setting.
+			Limitation []struct {
+				// Type `hardware` when the hardware cannot do what the setting controls, `plexPass` when the account lacks a Plex Pass feature the setting needs, and `signIn` when the server has to be signed in first.
+				Type MediaContainerWithServerSettingsMediaContainerSettingLimitationType `json:"type"`
+			} `json:"Limitation,omitempty,omitzero"`
+
+			// AcceptsUnlistedValues The values in `Enum` are presets rather than the only ones the setting accepts, so a client can offer a free choice alongside them. Present only when true.
+			AcceptsUnlistedValues bool `json:"acceptsUnlistedValues,omitempty,omitzero"`
+
+			// Category What the setting is about, for gathering related settings together within a group or finding them across groups. It is not tied to a group, so the same category turns up in every group with settings of that kind. Absent for a setting that has none, which includes every hidden one.
+			Category string `json:"category,omitempty,omitzero"`
+
+			// DefaultValue The value the setting takes when none has been chosen.
+			DefaultValue MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue `json:"defaultValue,omitempty,omitzero"`
+
+			// ElementType The type of every entry of a list. Present only for a list.
+			ElementType MediaContainerWithServerSettingsMediaContainerSettingElementType `json:"elementType,omitempty,omitzero"`
+
+			// Group The section of a settings UI the setting is presented in. Absent for a setting that is not presented anywhere.
+			Group MediaContainerWithServerSettingsMediaContainerSettingGroup `json:"group,omitempty,omitzero"`
+
+			// ID The setting's identifier
+			ID string `json:"id"`
+
+			// Label A user-friendly name for the setting, in the language the request asked for. Absent for a setting nobody is shown.
+			Label string `json:"label,omitempty,omitzero"`
+
+			// RangeElementType The type both ends of a range are, whether the setting's own range or every range a list of ranges holds. Present only for those.
+			RangeElementType MediaContainerWithServerSettingsMediaContainerSettingRangeElementType `json:"rangeElementType,omitempty,omitzero"`
+
+			// Summary A description of the setting, in the language the request asked for. Absent when there is nothing to add to the label.
+			Summary string `json:"summary,omitempty,omitzero"`
+
+			// Type The type of the setting's value. A list holds its values in its `Item` entries rather than in `value`, and a range's value is its start and its end.
+			Type MediaContainerWithServerSettingsMediaContainerSettingType `json:"type"`
+
+			// Value The value that has been chosen for the setting. Absent while it stands at its default, when `defaultValue` is the value in force, and never present for a list.
+			Value MediaContainerWithServerSettings_MediaContainer_Setting_Value `json:"value,omitempty,omitzero"`
+		} `json:"Setting,omitempty,omitzero"`
+		Identifier string `json:"identifier,omitempty,omitzero"`
+
+		// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+		Offset int `json:"offset,omitempty,omitzero"`
+		Size   int `json:"size,omitempty,omitzero"`
+
+		// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+		TotalSize int `json:"totalSize,omitempty,omitzero"`
+	} `json:"MediaContainer,omitempty,omitzero"`
+}
+
+// MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition How the two have to compare for the rule to hold. Absent means `equal`.
+type MediaContainerWithServerSettingsMediaContainerSettingDependsOnCondition string
+
+// MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.DependsOn.Value.0.
+type MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0 = string
+
+// MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.DependsOn.Value.1.
+type MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1 = float32
+
+// MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.DependsOn.Value.2.
+type MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2 = bool
+
+// MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value The value the rule compares that setting's value in force with
+type MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value struct {
+	union json.RawMessage
+}
+
+// MediaContainerWithServerSettingsMediaContainerSettingEnumValue0 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Enum.Value.0.
+type MediaContainerWithServerSettingsMediaContainerSettingEnumValue0 = string
+
+// MediaContainerWithServerSettingsMediaContainerSettingEnumValue1 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Enum.Value.1.
+type MediaContainerWithServerSettingsMediaContainerSettingEnumValue1 = float32
+
+// MediaContainerWithServerSettingsMediaContainerSettingEnumValue2 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Enum.Value.2.
+type MediaContainerWithServerSettingsMediaContainerSettingEnumValue2 = bool
+
+// MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value A value the setting accepts
+type MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value struct {
+	union json.RawMessage
+}
+
+// MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Item.DefaultValue.0.
+type MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0 = string
+
+// MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Item.DefaultValue.1.
+type MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1 = float32
+
+// MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Item.DefaultValue.2.
+type MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2 = bool
+
+// MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue The value the entry holds when none has been chosen
+type MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue struct {
+	union json.RawMessage
+}
+
+// MediaContainerWithServerSettingsMediaContainerSettingItemValue0 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Item.Value.0.
+type MediaContainerWithServerSettingsMediaContainerSettingItemValue0 = string
+
+// MediaContainerWithServerSettingsMediaContainerSettingItemValue1 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Item.Value.1.
+type MediaContainerWithServerSettingsMediaContainerSettingItemValue1 = float32
+
+// MediaContainerWithServerSettingsMediaContainerSettingItemValue2 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Item.Value.2.
+type MediaContainerWithServerSettingsMediaContainerSettingItemValue2 = bool
+
+// MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value The value the entry holds, of the list's `elementType`
+type MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value struct {
+	union json.RawMessage
+}
+
+// MediaContainerWithServerSettingsMediaContainerSettingLimitationType `hardware` when the hardware cannot do what the setting controls, `plexPass` when the account lacks a Plex Pass feature the setting needs, and `signIn` when the server has to be signed in first.
+type MediaContainerWithServerSettingsMediaContainerSettingLimitationType string
+
+// MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.DefaultValue.0.
+type MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0 = string
+
+// MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.DefaultValue.1.
+type MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1 = float32
+
+// MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.DefaultValue.2.
+type MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2 = bool
+
+// MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue The value the setting takes when none has been chosen.
+type MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue struct {
+	union json.RawMessage
+}
+
+// MediaContainerWithServerSettingsMediaContainerSettingElementType The type of every entry of a list. Present only for a list.
+type MediaContainerWithServerSettingsMediaContainerSettingElementType string
+
+// MediaContainerWithServerSettingsMediaContainerSettingGroup The section of a settings UI the setting is presented in. Absent for a setting that is not presented anywhere.
+type MediaContainerWithServerSettingsMediaContainerSettingGroup string
+
+// MediaContainerWithServerSettingsMediaContainerSettingRangeElementType The type both ends of a range are, whether the setting's own range or every range a list of ranges holds. Present only for those.
+type MediaContainerWithServerSettingsMediaContainerSettingRangeElementType string
+
+// MediaContainerWithServerSettingsMediaContainerSettingType The type of the setting's value. A list holds its values in its `Item` entries rather than in `value`, and a range's value is its start and its end.
+type MediaContainerWithServerSettingsMediaContainerSettingType string
+
+// MediaContainerWithServerSettingsMediaContainerSettingValue0 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Value.0.
+type MediaContainerWithServerSettingsMediaContainerSettingValue0 = string
+
+// MediaContainerWithServerSettingsMediaContainerSettingValue1 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Value.1.
+type MediaContainerWithServerSettingsMediaContainerSettingValue1 = float32
+
+// MediaContainerWithServerSettingsMediaContainerSettingValue2 defines model for MediaContainerWithServerSettings.MediaContainer.Setting.Value.2.
+type MediaContainerWithServerSettingsMediaContainerSettingValue2 = bool
+
+// MediaContainerWithServerSettings_MediaContainer_Setting_Value The value that has been chosen for the setting. Absent while it stands at its default, when `defaultValue` is the value in force, and never present for a list.
+type MediaContainerWithServerSettings_MediaContainer_Setting_Value struct {
+	union json.RawMessage
+}
+
+// MediaContainerWithSettingErrors defines model for mediaContainerWithSettingErrors.
+type MediaContainerWithSettingErrors struct {
+	MediaContainer struct {
+		// Error Each setting a batch of changes was turned down over, or the batch as a whole when it could not be read.
+		Error []struct {
+			// ID The setting, as the batch named it. Absent when the batch was turned down as a whole.
+			ID string `json:"id,omitempty,omitzero"`
+
+			// Reason Why it was turned down. `unknownSetting` covers a setting the caller could not have seen as well as one that does not exist, `typeMismatch` a value of the wrong type, `valueNotAllowed` a value the setting does not accept, `writeFailed` a change that could not be written down, `invalidBody` a body that is not an object of setting values, and `limited` a setting sent with a `Limitation`, which this endpoint will not change until nothing limits it.
+			Reason MediaContainerWithSettingErrorsMediaContainerErrorReason `json:"reason"`
+		} `json:"Error,omitempty,omitzero"`
+		Identifier string `json:"identifier,omitempty,omitzero"`
+
+		// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+		Offset int `json:"offset,omitempty,omitzero"`
+		Size   int `json:"size,omitempty,omitzero"`
+
+		// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+		TotalSize int `json:"totalSize,omitempty,omitzero"`
+	} `json:"MediaContainer,omitempty,omitzero"`
+}
+
+// MediaContainerWithSettingErrorsMediaContainerErrorReason Why it was turned down. `unknownSetting` covers a setting the caller could not have seen as well as one that does not exist, `typeMismatch` a value of the wrong type, `valueNotAllowed` a value the setting does not accept, `writeFailed` a change that could not be written down, `invalidBody` a body that is not an object of setting values, and `limited` a setting sent with a `Limitation`, which this endpoint will not change until nothing limits it.
+type MediaContainerWithSettingErrorsMediaContainerErrorReason string
+
 // MediaContainerWithSettings defines model for mediaContainerWithSettings.
 type MediaContainerWithSettings struct {
 	MediaContainer struct {
@@ -6466,6 +7035,61 @@ type MetadataAgentProviderGroupItem struct {
 	Order float32 `json:"order,omitempty,omitzero"`
 }
 
+// MyPlexAccount defines model for myPlexAccount.
+type MyPlexAccount struct {
+	// Error Any errors encountered while performing the requested account operation
+	Error []struct {
+		Error string `json:"error,omitempty,omitzero"`
+	} `json:"Error,omitempty,omitzero"`
+
+	// MappingError Why remote access is unavailable, or empty when there is no error.  An empty value alone does not mean remote access works, because it is also empty while the mapping is still being confirmed - see `reachabilityPending`
+	MappingError MyPlexAccountMappingError `json:"mappingError,omitempty,omitzero"`
+
+	// MappingState Whether the server has a NAT mapping for remote access.  Note that `mapped` only means a mapping exists, not that remote access works: it also covers every state in which the mapping was obtained but publishing to plex.tv failed.  Consult `mappingError` and `reachabilityPending` before treating `mapped` as success
+	MappingState MyPlexAccountMappingState `json:"mappingState,omitempty,omitzero"`
+
+	// PrivateAddress The local address the mapping points at.  Only present when `mappingState` is `mapped`
+	PrivateAddress string `json:"privateAddress,omitempty,omitzero"`
+
+	// PrivatePort The local port the mapping points at.  Only present when `mappingState` is `mapped`
+	PrivatePort int `json:"privatePort,omitempty,omitzero"`
+
+	// PublicAddress The public address the server is reachable at.  Only present when `mappingState` is `mapped`
+	PublicAddress string `json:"publicAddress,omitempty,omitzero"`
+
+	// PublicPort The public port the server is reachable at.  Only present when `mappingState` is `mapped`
+	PublicPort int `json:"publicPort,omitempty,omitzero"`
+
+	// ReachabilityPending Available: 1.2.4
+	//
+	// Whether the server is still waiting for plex.tv to confirm it can be reached through the mapping.  While this is true the server has a mapping but no verdict, so `mappingState` reads `mapped` with an empty `mappingError` despite remote access not being known to work.  Clients should keep showing remote access as being checked rather than reporting success until this is false.  Servers that predate this field omit it
+	ReachabilityPending bool `json:"reachabilityPending,omitempty,omitzero"`
+
+	// SignInState Whether the server is signed in to plex.tv.  `none` means no account is configured, `invalid` means the stored credentials were rejected
+	SignInState MyPlexAccountSignInState `json:"signInState,omitempty,omitzero"`
+
+	// SubscriptionActive Whether the server owner has an active Plex Pass subscription
+	SubscriptionActive bool `json:"subscriptionActive,omitempty,omitzero"`
+
+	// SubscriptionFeatures A comma-separated list of features granted by the subscription.  Omitted when the account has no subscription features
+	SubscriptionFeatures string `json:"subscriptionFeatures,omitempty,omitzero"`
+
+	// SubscriptionState The state of the server owner's Plex Pass subscription
+	SubscriptionState string `json:"subscriptionState,omitempty,omitzero"`
+
+	// Username The plex.tv account the server is signed in to.  Empty when the server is not signed in
+	Username string `json:"username,omitempty,omitzero"`
+}
+
+// MyPlexAccountMappingError Why remote access is unavailable, or empty when there is no error.  An empty value alone does not mean remote access works, because it is also empty while the mapping is still being confirmed - see `reachabilityPending`
+type MyPlexAccountMappingError string
+
+// MyPlexAccountMappingState Whether the server has a NAT mapping for remote access.  Note that `mapped` only means a mapping exists, not that remote access works: it also covers every state in which the mapping was obtained but publishing to plex.tv failed.  Consult `mappingError` and `reachabilityPending` before treating `mapped` as success
+type MyPlexAccountMappingState string
+
+// MyPlexAccountSignInState Whether the server is signed in to plex.tv.  `none` means no account is configured, `invalid` means the stored credentials were rejected
+type MyPlexAccountSignInState string
+
 // Part `Part` represents a particular file or "part" of a media item. The part is the playable unit of the media hierarchy. Suppose that a movie library contains a movie that is broken up into files, reminiscent of a movie split across two BDs. The metadata item represents information about the movie, the media item represents this instance of the movie at this resolution and quality, and the part items represent the two playable files.  If another media were added which contained the joining of these two parts transcoded down to a lower resolution, then this metadata would contain 2 medias, one with 2 parts and one with 1 part.
 type Part struct {
 	Stream       []Stream    `json:"Stream,omitempty,omitzero"`
@@ -6540,16 +7164,19 @@ type ServerConfiguration struct {
 	Offset int `json:"offset,omitempty,omitzero"`
 
 	// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-	OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-	Platform                 string `json:"platform,omitempty,omitzero"`
-	PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-	PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-	PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-	ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-	Size                     int    `json:"size,omitempty,omitzero"`
-	StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-	StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-	Sync                     bool   `json:"sync,omitempty,omitzero"`
+	OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+	Platform          string `json:"platform,omitempty,omitzero"`
+	PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+	PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+	PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+	ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+	Size              int    `json:"size,omitempty,omitzero"`
+
+	// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+	StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+	StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+	StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+	Sync                             bool `json:"sync,omitempty,omitzero"`
 
 	// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
 	TotalSize                     int  `json:"totalSize,omitempty,omitzero"`
@@ -6570,6 +7197,15 @@ type ServerConfiguration struct {
 	Updater                    bool        `json:"updater,omitempty,omitzero"`
 	Version                    string      `json:"version,omitempty,omitzero"`
 	VoiceSearch                bool        `json:"voiceSearch,omitempty,omitzero"`
+}
+
+// SettingRange A range, from where it starts to where it ends, each a value of the setting's `rangeElementType`. The two are kept as given rather than put in order, since a range can run either way round: a window of the day that crosses midnight ends before it starts. Both are always present. In XML a range is a child element rather than an attribute, named `Value` or `DefaultValue`, with its two ends as attributes.
+type SettingRange struct {
+	// End Where the range ends
+	End float32 `json:"end"`
+
+	// Start Where the range starts
+	Start float32 `json:"start"`
 }
 
 // Sort defines model for sort.
@@ -6820,7 +7456,7 @@ type Composite struct {
 	// Crop Where to crop source images to fit into composite image proportions
 	Crop string `json:"crop,omitempty,omitzero"`
 
-	// Format The image type
+	// Format The image type.  Any value not listed is taken as jpg
 	Format string `json:"format,omitempty,omitzero"`
 
 	// Height The height of the image
@@ -7087,16 +7723,19 @@ type RequestHandlerSlashGetResponses200 struct {
 		Offset int `json:"offset,omitempty,omitzero"`
 
 		// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-		OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-		Platform                 string `json:"platform,omitempty,omitzero"`
-		PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-		PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-		PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-		ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-		Size                     int    `json:"size,omitempty,omitzero"`
-		StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-		StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-		Sync                     bool   `json:"sync,omitempty,omitzero"`
+		OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+		Platform          string `json:"platform,omitempty,omitzero"`
+		PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+		PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+		PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+		ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+		Size              int    `json:"size,omitempty,omitzero"`
+
+		// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+		StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+		StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+		StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+		Sync                             bool `json:"sync,omitempty,omitzero"`
 
 		// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
 		TotalSize                     int  `json:"totalSize,omitempty,omitzero"`
@@ -7149,8 +7788,6 @@ type SlashGetResponses200 struct {
 		Content          string `json:"content,omitempty,omitzero"`
 		Identifier       string `json:"identifier,omitempty,omitzero"`
 		LibrarySectionID int    `json:"librarySectionID,omitempty,omitzero"`
-		MediaTagPrefix   string `json:"mediaTagPrefix,omitempty,omitzero"`
-		MediaTagVersion  int    `json:"mediaTagVersion,omitempty,omitzero"`
 		Size             int    `json:"size,omitempty,omitzero"`
 		SortAsc          bool   `json:"sortAsc,omitempty,omitzero"`
 		Thumb            string `json:"thumb,omitempty,omitzero"`
@@ -7210,6 +7847,55 @@ type PutScrobbleParams struct {
 
 	// URI The URI of the item to mark as played.  See intro for description of the URIs
 	URI string `form:"uri,omitempty" json:"uri,omitempty,omitzero"`
+}
+
+// PreferenceSettingsGetSlashParams defines parameters for PreferenceSettingsGetSlash.
+type PreferenceSettingsGetSlashParams struct {
+	// Group Only the settings in these groups, as a comma-separated list. An empty value asks for the settings in no group, which are the ones a settings UI never presents.
+	Group string `form:"group,omitempty" json:"group,omitempty,omitzero"`
+
+	// IncludeMeta Whether to include a `Meta` block describing what a setting can be: the groups and categories the caller has settings in, whichever groups were asked for, every type a value can have, every flag a setting can carry, every condition a `DependsOn` rule can have, and every type a `Limitation` can have, with the reason for it.
+	IncludeMeta PreferenceSettingsGetSlashParamsIncludeMeta `form:"includeMeta,omitempty" json:"includeMeta,omitempty,omitzero"`
+}
+
+// PreferenceSettingsGetSlashParamsIncludeMeta defines parameters for PreferenceSettingsGetSlash.
+type PreferenceSettingsGetSlashParamsIncludeMeta int
+
+// PreferenceSettingsPatchSlashJSONBody defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody map[string]PreferenceSettingsPatchSlashJSONBody_AdditionalProperties
+
+// PreferenceSettingsPatchSlashJSONBody0 defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody0 = string
+
+// PreferenceSettingsPatchSlashJSONBody1 defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody1 = float32
+
+// PreferenceSettingsPatchSlashJSONBody2 defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody2 = bool
+
+// PreferenceSettingsPatchSlashJSONBody4 defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody4 = []struct {
+	ID    string                                       `json:"id"`
+	Value PreferenceSettingsPatchSlashJSONBody_4_Value `json:"value,omitempty,omitzero"`
+}
+
+// PreferenceSettingsPatchSlashJSONBody4Value0 defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody4Value0 = string
+
+// PreferenceSettingsPatchSlashJSONBody4Value1 defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody4Value1 = float32
+
+// PreferenceSettingsPatchSlashJSONBody4Value2 defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody4Value2 = bool
+
+// PreferenceSettingsPatchSlashJSONBody_4_Value defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody_4_Value struct {
+	union json.RawMessage
+}
+
+// PreferenceSettingsPatchSlashJSONBody_AdditionalProperties defines parameters for PreferenceSettingsPatchSlash.
+type PreferenceSettingsPatchSlashJSONBody_AdditionalProperties struct {
+	union json.RawMessage
 }
 
 // TimelinePostSlashParams defines parameters for TimelinePostSlash.
@@ -7839,7 +8525,7 @@ type LibraryMetadataGetSlashParamsAugmentCount int
 
 // LibraryMetadataPutSlashParams defines parameters for LibraryMetadataPutSlash.
 type LibraryMetadataPutSlashParams struct {
-	// Args The new values for the metadata item
+	// Args The new values for the metadata item.  Artwork and theme values, in the `thumb`, `art`, `banner`, `clearLogo`, `squareArt` and `theme` fields and in the `tag.thumb`, `tag.art`, `tag.theme` and `tagging.thumb` keys of any tag form (as in `genre[0].tag.thumb`), must be empty, `default://`, an http or https url, or a `metadata://`, `media://` or `upload://` reference.  So must `tagging.text` in the tag form of `thumb`, `art`, `clearLogo`, `squareArt` and `theme`, which holds where the asset came from.
 	Args map[string]interface{} `form:"args,omitempty" json:"args,omitempty,omitzero"`
 }
 
@@ -8109,7 +8795,7 @@ type LibraryMetadataPostElementParamsElement string
 
 // LibraryMetadataPutElementParams defines parameters for LibraryMetadataPutElement.
 type LibraryMetadataPutElementParams struct {
-	// URL The url of the new asset.
+	// URL The url of the new asset: an http or https url, a `metadata://`, `media://` or `upload://` reference, `default://` to pick the item's default asset, or one of the choices the server lists for the element.  The server may store the first usable choice instead.  This route doesn't use the choices `/themes` lists, so `theme` can only be set to an http or https url; a bundle reference or `default://` gets the 500 below.
 	URL string `form:"url,omitempty" json:"url,omitempty,omitzero"`
 }
 
@@ -8291,7 +8977,7 @@ type LibrarySectionPutAllParams struct {
 	// Filters The filters to apply to determine which items should be modified
 	Filters string `form:"filters,omitempty" json:"filters,omitempty,omitzero"`
 
-	// FieldValue Set the specified field to a new value
+	// FieldValue Set the specified field to a new value.  The artwork and theme fields (`thumb`, `art`, `banner`, `clearLogo`, `squareArt` and `theme`) must be empty, `default://`, an http or https url, or a `metadata://`, `media://` or `upload://` reference, and any other value is a 400.
 	FieldValue string `form:"field.value,omitempty" json:"field.value,omitempty,omitzero"`
 
 	// FieldLocked Set the specified field to locked (or unlocked if set to 0)
@@ -8315,7 +9001,7 @@ type LibrarySectionPutAllParams struct {
 	// TagtypeIdxTagTag Creates tag and associates it with each item in the set. - [idx] links this and the next parameters together
 	TagtypeIdxTagTag string `form:"tagtype[idx].tag.tag,omitempty" json:"tagtype[idx].tag.tag,omitempty,omitzero"`
 
-	// TagtypeIdxTaggingObject Here `object` may be text/thumb/art/theme - Optionally used in conjunction with tag.tag, to update association info across the set.
+	// TagtypeIdxTaggingObject Here `object` may be `text`, or, with `tag` in place of `tagging`, `thumb`, `art` or `theme` for the tag's artwork - Optionally used in conjunction with tag.tag, to update association info across the set.  Artwork must be empty, `default://`, an http or https url, or a `metadata://`, `media://` or `upload://` reference, and any other value is a 400, as it is for a `tagging.thumb`, which this route otherwise ignores.  The same holds for `text` in the tag form of `thumb`, `art`, `clearLogo`, `squareArt` and `theme`, which holds where the asset came from.
 	TagtypeIdxTaggingObject string `form:"tagtype[idx].tagging.object,omitempty" json:"tagtype[idx].tagging.object,omitempty,omitzero"`
 
 	// TagtypeTagTag Remove comma separated tags from the set of items
@@ -8330,6 +9016,12 @@ type LibrarySectionPutAllParamsFieldLocked int
 
 // LibrarySectionGetAudioCodecsParams defines parameters for LibrarySectionGetAudioCodecs.
 type LibrarySectionGetAudioCodecsParams struct {
+	// MediaQuery This is a complex query built of several parameters.  See [API Info section](#section/API-Info/Media-Queries) for information on building media queries
+	MediaQuery MediaQuery `form:"mediaQuery,omitempty" json:"mediaQuery,omitempty,omitzero"`
+}
+
+// LibrarySectionGetAudioLanguagesParams defines parameters for LibrarySectionGetAudioLanguages.
+type LibrarySectionGetAudioLanguagesParams struct {
 	// MediaQuery This is a complex query built of several parameters.  See [API Info section](#section/API-Info/Media-Queries) for information on building media queries
 	MediaQuery MediaQuery `form:"mediaQuery,omitempty" json:"mediaQuery,omitempty,omitzero"`
 }
@@ -8449,6 +9141,12 @@ type LibrarySectionPostRefreshParamsForce int
 
 // LibrarySectionGetSubtitleCodecsParams defines parameters for LibrarySectionGetSubtitleCodecs.
 type LibrarySectionGetSubtitleCodecsParams struct {
+	// MediaQuery This is a complex query built of several parameters.  See [API Info section](#section/API-Info/Media-Queries) for information on building media queries
+	MediaQuery MediaQuery `form:"mediaQuery,omitempty" json:"mediaQuery,omitempty,omitzero"`
+}
+
+// LibrarySectionGetSubtitleLanguagesParams defines parameters for LibrarySectionGetSubtitleLanguages.
+type LibrarySectionGetSubtitleLanguagesParams struct {
 	// MediaQuery This is a complex query built of several parameters.  See [API Info section](#section/API-Info/Media-Queries) for information on building media queries
 	MediaQuery MediaQuery `form:"mediaQuery,omitempty" json:"mediaQuery,omitempty,omitzero"`
 }
@@ -8790,12 +9488,18 @@ type MediaSubscriptionsPutSubscriptionMoveParams struct {
 	After int `form:"after,omitempty" json:"after,omitempty,omitzero"`
 }
 
+// MyPlexClaimParams defines parameters for MyPlexClaim.
+type MyPlexClaimParams struct {
+	// Token A claim token from plex.tv, obtained as the account that is to own the server.
+	Token string `form:"token" json:"token"`
+}
+
 // ImageTranscodeParams defines parameters for ImageTranscode.
 type ImageTranscodeParams struct {
-	// URL The source URL for the image to transcode.  Note, if this URL requires a token such as `X-Plex-Token`, it should be given as a query parameter to this url.
+	// URL The source URL for the image to transcode.  Note, if this URL requires a token such as `X-Plex-Token`, it should be given as a query parameter to this url.  A URL pointing outside this server must use http or https and name a public host; private, loopback and link-local destinations are refused.
 	URL string `form:"url,omitempty" json:"url,omitempty,omitzero"`
 
-	// Format The output format for the image; defaults to jpg
+	// Format The output format for the image.  Without one, or with a format the server does not encode, a PNG source stays PNG and anything else becomes jpg
 	Format ImageTranscodeParamsFormat `form:"format,omitempty" json:"format,omitempty,omitzero"`
 
 	// Width The desired width of the output image
@@ -8917,16 +9621,16 @@ type PlayQueuePostSlash200JSONResponseBody_MediaContainer struct {
 	// PlayQueueID The ID of the play queue, which is used in subsequent requests.
 	PlayQueueID int `json:"playQueueID,omitempty,omitzero"`
 
-	// PlayQueueLastAddedItemID Defines where the "Up Next" region starts
+	// PlayQueueLastAddedItemID Defines where the "Up Next" region starts. Left out when the requesting account cannot access that item, so the response then has no "Up Next" region.
 	PlayQueueLastAddedItemID string `json:"playQueueLastAddedItemID,omitempty,omitzero"`
 
-	// PlayQueueSelectedItemID The queue item ID of the currently selected  item.
+	// PlayQueueSelectedItemID The queue item ID of the currently selected  item. Left out when the requesting account cannot access that item.
 	PlayQueueSelectedItemID int `json:"playQueueSelectedItemID,omitempty,omitzero"`
 
-	// PlayQueueSelectedItemOffset The offset of the selected item in the play queue, from the beginning of the queue.
+	// PlayQueueSelectedItemOffset The offset of the selected item in the play queue, from the beginning of the queue, not counting items the requesting account cannot access.
 	PlayQueueSelectedItemOffset int `json:"playQueueSelectedItemOffset,omitempty,omitzero"`
 
-	// PlayQueueSelectedMetadataItemID The metadata item ID of the currently selected item (matches `ratingKey` attribute in metadata item if the media provider is a library).
+	// PlayQueueSelectedMetadataItemID The metadata item ID of the currently selected item (matches `ratingKey` attribute in metadata item if the media provider is a library). Left out when the requesting account cannot access that item.
 	PlayQueueSelectedMetadataItemID int `json:"playQueueSelectedMetadataItemID,omitempty,omitzero"`
 
 	// PlayQueueShuffled Whether or not the queue is shuffled.
@@ -8935,7 +9639,7 @@ type PlayQueuePostSlash200JSONResponseBody_MediaContainer struct {
 	// PlayQueueSourceURI The original URI used to create the play queue.
 	PlayQueueSourceURI string `json:"playQueueSourceURI,omitempty,omitzero"`
 
-	// PlayQueueTotalCount The total number of items in the play queue.
+	// PlayQueueTotalCount The total number of items in the play queue, not counting items the requesting account cannot access. Items the server has not loaded into the queue yet are counted until it does.
 	PlayQueueTotalCount int `json:"playQueueTotalCount,omitempty,omitzero"`
 
 	// PlayQueueVersion The version of the play queue. It increments every time a change is made to the play queue to assist clients in knowing when to refresh.
@@ -8949,10 +9653,13 @@ type PlayQueuePostSlash200JSONResponseBody_MediaContainer struct {
 
 // PlayQueueQueueGetSlashParams defines parameters for PlayQueueQueueGetSlash.
 type PlayQueueQueueGetSlashParams struct {
-	// Own If the server should transfer ownership to the requesting client (used in remote control scenarios).
+	// Own Whether to hand the play queue to the requesting client (used in remote control scenarios), replacing that client's existing play queue of the same account and type. The play queue keeps the account that owns it, also when the server owner takes it over. Nothing changes unless a client identifier is sent, as `owner` or `X-Plex-Client-Identifier`. The background processing queue can't be taken over and answers 400.
 	Own PlayQueueQueueGetSlashParamsOwn `form:"own,omitempty" json:"own,omitempty,omitzero"`
 
-	// Center The play queue item ID for the center of the window - this doesn't change the current selected item.
+	// Owner With `own`, the client identifier of the client to hand the play queue to. Defaults to the request's `X-Plex-Client-Identifier`.
+	Owner string `form:"owner,omitempty" json:"owner,omitempty,omitzero"`
+
+	// Center The play queue item ID for the center of the window - this doesn't change the current selected item. An item of another play queue is treated as an unknown one.
 	Center string `form:"center,omitempty" json:"center,omitempty,omitzero"`
 
 	// Window How many items on each side of the center of the window
@@ -8979,7 +9686,7 @@ type PlayQueueQueuePutSlashParams struct {
 	// URI The content URI for what we're adding to the queue.
 	URI string `form:"uri,omitempty" json:"uri,omitempty,omitzero"`
 
-	// PlaylistID The ID of the playlist to add to the playQueue.
+	// PlaylistID The ID of the playlist to add to the playQueue. Only a playlist the requesting account owns, or one shared with it, can be added; the server owner can add any.
 	PlaylistID string `form:"playlistID,omitempty" json:"playlistID,omitempty,omitzero"`
 
 	// Next Play this item next (defaults to 0 - queueing at the end of manually queued items).
@@ -8991,7 +9698,7 @@ type PlayQueueQueuePutSlashParamsNext int
 
 // PlayQueueQueuePutItemsMoveParams defines parameters for PlayQueueQueuePutItemsMove.
 type PlayQueueQueuePutItemsMoveParams struct {
-	// After The play queue item ID to insert the new item after. If not present, moves to the beginning.
+	// After The play queue item ID to insert the new item after. If not present, moves to the beginning. An item of another play queue is treated as an unknown one.
 	After int `form:"after,omitempty" json:"after,omitempty,omitzero"`
 }
 
@@ -9015,7 +9722,7 @@ type PlaylistPostSlashParams struct {
 	// URI The content URI for what we're playing (e.g. `library://...`).
 	URI string `form:"uri,omitempty" json:"uri,omitempty,omitzero"`
 
-	// PlayQueueID To create a playlist from an existing play queue.
+	// PlayQueueID To create a playlist from an existing play queue. Only the account that owns the play queue, or the server owner, can use it; any other ID creates an empty playlist. Items the requesting account cannot access are left out.
 	PlayQueueID int `form:"playQueueID,omitempty" json:"playQueueID,omitempty,omitzero"`
 }
 
@@ -9045,7 +9752,7 @@ type PlaylistPutItemsParams struct {
 	// URI The content URI for the playlist.
 	URI string `form:"uri,omitempty" json:"uri,omitempty,omitzero"`
 
-	// PlayQueueID The play queue to add to a playlist.
+	// PlayQueueID The play queue to add to a playlist. Only the account that owns the play queue, or the server owner, can use it; any other ID adds nothing. Items the requesting account cannot access are left out.
 	PlayQueueID int `form:"playQueueID,omitempty" json:"playQueueID,omitempty,omitzero"`
 }
 
@@ -9334,7 +10041,7 @@ type SecurityPostTokenParamsScope string
 
 // UltraBlurGetColorsParams defines parameters for UltraBlurGetColors.
 type UltraBlurGetColorsParams struct {
-	// URL Url for image which requires color extraction. Can be relative PMS library path or absolute url.
+	// URL Url for image which requires color extraction. Can be a relative PMS library path, or an absolute http or https url naming a public host.
 	URL string `form:"url,omitempty" json:"url,omitempty,omitzero"`
 }
 
@@ -10330,6 +11037,9 @@ type TranscodeSubtitlesParamsSubtitles string
 
 // TranscodeSubtitlesParamsTranscodeType defines parameters for TranscodeSubtitles.
 type TranscodeSubtitlesParamsTranscodeType string
+
+// PreferenceSettingsPatchSlashJSONRequestBody defines body for PreferenceSettingsPatchSlash for application/json ContentType.
+type PreferenceSettingsPatchSlashJSONRequestBody PreferenceSettingsPatchSlashJSONBody
 
 // LogPostSlashTextRequestBody defines body for LogPostSlash for text/plain ContentType.
 type LogPostSlashTextRequestBody LogPostSlashTextBody
@@ -22257,6 +22967,638 @@ func (a StatusGetHistory200JSONResponseBody_MediaContainer) MarshalJSON() ([]byt
 	return json.Marshal(object)
 }
 
+// AsMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value as a MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) AsMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0() (MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) FromMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0(v MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0(v MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value as a MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) AsMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1() (MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) FromMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1(v MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1(v MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value as a MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) AsMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2() (MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) FromMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2(v MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2(v MediaContainerWithServerSettingsMediaContainerSettingDependsOnValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DependsOn_Value) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingEnumValue0 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value as a MediaContainerWithServerSettingsMediaContainerSettingEnumValue0
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) AsMediaContainerWithServerSettingsMediaContainerSettingEnumValue0() (MediaContainerWithServerSettingsMediaContainerSettingEnumValue0, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingEnumValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingEnumValue0 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingEnumValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) FromMediaContainerWithServerSettingsMediaContainerSettingEnumValue0(v MediaContainerWithServerSettingsMediaContainerSettingEnumValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingEnumValue0 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingEnumValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingEnumValue0(v MediaContainerWithServerSettingsMediaContainerSettingEnumValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingEnumValue1 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value as a MediaContainerWithServerSettingsMediaContainerSettingEnumValue1
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) AsMediaContainerWithServerSettingsMediaContainerSettingEnumValue1() (MediaContainerWithServerSettingsMediaContainerSettingEnumValue1, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingEnumValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingEnumValue1 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingEnumValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) FromMediaContainerWithServerSettingsMediaContainerSettingEnumValue1(v MediaContainerWithServerSettingsMediaContainerSettingEnumValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingEnumValue1 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingEnumValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingEnumValue1(v MediaContainerWithServerSettingsMediaContainerSettingEnumValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingEnumValue2 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value as a MediaContainerWithServerSettingsMediaContainerSettingEnumValue2
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) AsMediaContainerWithServerSettingsMediaContainerSettingEnumValue2() (MediaContainerWithServerSettingsMediaContainerSettingEnumValue2, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingEnumValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingEnumValue2 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingEnumValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) FromMediaContainerWithServerSettingsMediaContainerSettingEnumValue2(v MediaContainerWithServerSettingsMediaContainerSettingEnumValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingEnumValue2 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingEnumValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingEnumValue2(v MediaContainerWithServerSettingsMediaContainerSettingEnumValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Enum_Value) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as a MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) AsMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0() (MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as the provided MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) FromMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0(v MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue, using the provided MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) MergeMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0(v MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as a MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) AsMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1() (MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as the provided MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) FromMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1(v MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue, using the provided MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) MergeMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1(v MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as a MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) AsMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2() (MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as the provided MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) FromMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2(v MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue, using the provided MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) MergeMediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2(v MediaContainerWithServerSettingsMediaContainerSettingItemDefaultValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSettingRange returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as a SettingRange
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) AsSettingRange() (SettingRange, error) {
+	var body SettingRange
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSettingRange overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue as the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) FromSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSettingRange performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue, using the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) MergeSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_DefaultValue) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingItemValue0 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as a MediaContainerWithServerSettingsMediaContainerSettingItemValue0
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) AsMediaContainerWithServerSettingsMediaContainerSettingItemValue0() (MediaContainerWithServerSettingsMediaContainerSettingItemValue0, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingItemValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingItemValue0 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingItemValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) FromMediaContainerWithServerSettingsMediaContainerSettingItemValue0(v MediaContainerWithServerSettingsMediaContainerSettingItemValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingItemValue0 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingItemValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingItemValue0(v MediaContainerWithServerSettingsMediaContainerSettingItemValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingItemValue1 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as a MediaContainerWithServerSettingsMediaContainerSettingItemValue1
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) AsMediaContainerWithServerSettingsMediaContainerSettingItemValue1() (MediaContainerWithServerSettingsMediaContainerSettingItemValue1, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingItemValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingItemValue1 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingItemValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) FromMediaContainerWithServerSettingsMediaContainerSettingItemValue1(v MediaContainerWithServerSettingsMediaContainerSettingItemValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingItemValue1 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingItemValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingItemValue1(v MediaContainerWithServerSettingsMediaContainerSettingItemValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingItemValue2 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as a MediaContainerWithServerSettingsMediaContainerSettingItemValue2
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) AsMediaContainerWithServerSettingsMediaContainerSettingItemValue2() (MediaContainerWithServerSettingsMediaContainerSettingItemValue2, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingItemValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingItemValue2 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingItemValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) FromMediaContainerWithServerSettingsMediaContainerSettingItemValue2(v MediaContainerWithServerSettingsMediaContainerSettingItemValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingItemValue2 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingItemValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingItemValue2(v MediaContainerWithServerSettingsMediaContainerSettingItemValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSettingRange returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as a SettingRange
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) AsSettingRange() (SettingRange, error) {
+	var body SettingRange
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSettingRange overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value as the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) FromSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSettingRange performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value, using the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) MergeSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Item_Value) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingDefaultValue0 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as a MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) AsMediaContainerWithServerSettingsMediaContainerSettingDefaultValue0() (MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingDefaultValue0 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as the provided MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) FromMediaContainerWithServerSettingsMediaContainerSettingDefaultValue0(v MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingDefaultValue0 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue, using the provided MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) MergeMediaContainerWithServerSettingsMediaContainerSettingDefaultValue0(v MediaContainerWithServerSettingsMediaContainerSettingDefaultValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingDefaultValue1 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as a MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) AsMediaContainerWithServerSettingsMediaContainerSettingDefaultValue1() (MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingDefaultValue1 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as the provided MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) FromMediaContainerWithServerSettingsMediaContainerSettingDefaultValue1(v MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingDefaultValue1 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue, using the provided MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) MergeMediaContainerWithServerSettingsMediaContainerSettingDefaultValue1(v MediaContainerWithServerSettingsMediaContainerSettingDefaultValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingDefaultValue2 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as a MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) AsMediaContainerWithServerSettingsMediaContainerSettingDefaultValue2() (MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingDefaultValue2 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as the provided MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) FromMediaContainerWithServerSettingsMediaContainerSettingDefaultValue2(v MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingDefaultValue2 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue, using the provided MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) MergeMediaContainerWithServerSettingsMediaContainerSettingDefaultValue2(v MediaContainerWithServerSettingsMediaContainerSettingDefaultValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSettingRange returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as a SettingRange
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) AsSettingRange() (SettingRange, error) {
+	var body SettingRange
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSettingRange overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue as the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) FromSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSettingRange performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue, using the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) MergeSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_DefaultValue) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingValue0 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as a MediaContainerWithServerSettingsMediaContainerSettingValue0
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Value) AsMediaContainerWithServerSettingsMediaContainerSettingValue0() (MediaContainerWithServerSettingsMediaContainerSettingValue0, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingValue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingValue0 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) FromMediaContainerWithServerSettingsMediaContainerSettingValue0(v MediaContainerWithServerSettingsMediaContainerSettingValue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingValue0 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingValue0
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingValue0(v MediaContainerWithServerSettingsMediaContainerSettingValue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingValue1 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as a MediaContainerWithServerSettingsMediaContainerSettingValue1
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Value) AsMediaContainerWithServerSettingsMediaContainerSettingValue1() (MediaContainerWithServerSettingsMediaContainerSettingValue1, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingValue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingValue1 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) FromMediaContainerWithServerSettingsMediaContainerSettingValue1(v MediaContainerWithServerSettingsMediaContainerSettingValue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingValue1 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingValue1
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingValue1(v MediaContainerWithServerSettingsMediaContainerSettingValue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMediaContainerWithServerSettingsMediaContainerSettingValue2 returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as a MediaContainerWithServerSettingsMediaContainerSettingValue2
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Value) AsMediaContainerWithServerSettingsMediaContainerSettingValue2() (MediaContainerWithServerSettingsMediaContainerSettingValue2, error) {
+	var body MediaContainerWithServerSettingsMediaContainerSettingValue2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMediaContainerWithServerSettingsMediaContainerSettingValue2 overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as the provided MediaContainerWithServerSettingsMediaContainerSettingValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) FromMediaContainerWithServerSettingsMediaContainerSettingValue2(v MediaContainerWithServerSettingsMediaContainerSettingValue2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMediaContainerWithServerSettingsMediaContainerSettingValue2 performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value, using the provided MediaContainerWithServerSettingsMediaContainerSettingValue2
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) MergeMediaContainerWithServerSettingsMediaContainerSettingValue2(v MediaContainerWithServerSettingsMediaContainerSettingValue2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSettingRange returns the union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as a SettingRange
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Value) AsSettingRange() (SettingRange, error) {
+	var body SettingRange
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSettingRange overwrites any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value as the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) FromSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSettingRange performs a merge with any union data inside the MediaContainerWithServerSettings_MediaContainer_Setting_Value, using the provided SettingRange
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) MergeSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MediaContainerWithServerSettings_MediaContainer_Setting_Value) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MediaContainerWithServerSettings_MediaContainer_Setting_Value) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsMediaContainerWithSettingsMediaContainerSettingDefault0 returns the union data inside the MediaContainerWithSettings_MediaContainer_Setting_Default as a MediaContainerWithSettingsMediaContainerSettingDefault0
 func (t MediaContainerWithSettings_MediaContainer_Setting_Default) AsMediaContainerWithSettingsMediaContainerSettingDefault0() (MediaContainerWithSettingsMediaContainerSettingDefault0, error) {
 	var body MediaContainerWithSettingsMediaContainerSettingDefault0
@@ -22609,6 +23951,260 @@ func (t *MediaSubscription_Setting_Value) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsPreferenceSettingsPatchSlashJSONBody4Value0 returns the union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as a PreferenceSettingsPatchSlashJSONBody4Value0
+func (t PreferenceSettingsPatchSlashJSONBody_4_Value) AsPreferenceSettingsPatchSlashJSONBody4Value0() (PreferenceSettingsPatchSlashJSONBody4Value0, error) {
+	var body PreferenceSettingsPatchSlashJSONBody4Value0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPreferenceSettingsPatchSlashJSONBody4Value0 overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as the provided PreferenceSettingsPatchSlashJSONBody4Value0
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) FromPreferenceSettingsPatchSlashJSONBody4Value0(v PreferenceSettingsPatchSlashJSONBody4Value0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePreferenceSettingsPatchSlashJSONBody4Value0 performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value, using the provided PreferenceSettingsPatchSlashJSONBody4Value0
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) MergePreferenceSettingsPatchSlashJSONBody4Value0(v PreferenceSettingsPatchSlashJSONBody4Value0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPreferenceSettingsPatchSlashJSONBody4Value1 returns the union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as a PreferenceSettingsPatchSlashJSONBody4Value1
+func (t PreferenceSettingsPatchSlashJSONBody_4_Value) AsPreferenceSettingsPatchSlashJSONBody4Value1() (PreferenceSettingsPatchSlashJSONBody4Value1, error) {
+	var body PreferenceSettingsPatchSlashJSONBody4Value1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPreferenceSettingsPatchSlashJSONBody4Value1 overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as the provided PreferenceSettingsPatchSlashJSONBody4Value1
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) FromPreferenceSettingsPatchSlashJSONBody4Value1(v PreferenceSettingsPatchSlashJSONBody4Value1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePreferenceSettingsPatchSlashJSONBody4Value1 performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value, using the provided PreferenceSettingsPatchSlashJSONBody4Value1
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) MergePreferenceSettingsPatchSlashJSONBody4Value1(v PreferenceSettingsPatchSlashJSONBody4Value1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPreferenceSettingsPatchSlashJSONBody4Value2 returns the union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as a PreferenceSettingsPatchSlashJSONBody4Value2
+func (t PreferenceSettingsPatchSlashJSONBody_4_Value) AsPreferenceSettingsPatchSlashJSONBody4Value2() (PreferenceSettingsPatchSlashJSONBody4Value2, error) {
+	var body PreferenceSettingsPatchSlashJSONBody4Value2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPreferenceSettingsPatchSlashJSONBody4Value2 overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as the provided PreferenceSettingsPatchSlashJSONBody4Value2
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) FromPreferenceSettingsPatchSlashJSONBody4Value2(v PreferenceSettingsPatchSlashJSONBody4Value2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePreferenceSettingsPatchSlashJSONBody4Value2 performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value, using the provided PreferenceSettingsPatchSlashJSONBody4Value2
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) MergePreferenceSettingsPatchSlashJSONBody4Value2(v PreferenceSettingsPatchSlashJSONBody4Value2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSettingRange returns the union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as a SettingRange
+func (t PreferenceSettingsPatchSlashJSONBody_4_Value) AsSettingRange() (SettingRange, error) {
+	var body SettingRange
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSettingRange overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value as the provided SettingRange
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) FromSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSettingRange performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_4_Value, using the provided SettingRange
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) MergeSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PreferenceSettingsPatchSlashJSONBody_4_Value) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PreferenceSettingsPatchSlashJSONBody_4_Value) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPreferenceSettingsPatchSlashJSONBody0 returns the union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as a PreferenceSettingsPatchSlashJSONBody0
+func (t PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) AsPreferenceSettingsPatchSlashJSONBody0() (PreferenceSettingsPatchSlashJSONBody0, error) {
+	var body PreferenceSettingsPatchSlashJSONBody0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPreferenceSettingsPatchSlashJSONBody0 overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as the provided PreferenceSettingsPatchSlashJSONBody0
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) FromPreferenceSettingsPatchSlashJSONBody0(v PreferenceSettingsPatchSlashJSONBody0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePreferenceSettingsPatchSlashJSONBody0 performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties, using the provided PreferenceSettingsPatchSlashJSONBody0
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) MergePreferenceSettingsPatchSlashJSONBody0(v PreferenceSettingsPatchSlashJSONBody0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPreferenceSettingsPatchSlashJSONBody1 returns the union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as a PreferenceSettingsPatchSlashJSONBody1
+func (t PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) AsPreferenceSettingsPatchSlashJSONBody1() (PreferenceSettingsPatchSlashJSONBody1, error) {
+	var body PreferenceSettingsPatchSlashJSONBody1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPreferenceSettingsPatchSlashJSONBody1 overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as the provided PreferenceSettingsPatchSlashJSONBody1
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) FromPreferenceSettingsPatchSlashJSONBody1(v PreferenceSettingsPatchSlashJSONBody1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePreferenceSettingsPatchSlashJSONBody1 performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties, using the provided PreferenceSettingsPatchSlashJSONBody1
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) MergePreferenceSettingsPatchSlashJSONBody1(v PreferenceSettingsPatchSlashJSONBody1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPreferenceSettingsPatchSlashJSONBody2 returns the union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as a PreferenceSettingsPatchSlashJSONBody2
+func (t PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) AsPreferenceSettingsPatchSlashJSONBody2() (PreferenceSettingsPatchSlashJSONBody2, error) {
+	var body PreferenceSettingsPatchSlashJSONBody2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPreferenceSettingsPatchSlashJSONBody2 overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as the provided PreferenceSettingsPatchSlashJSONBody2
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) FromPreferenceSettingsPatchSlashJSONBody2(v PreferenceSettingsPatchSlashJSONBody2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePreferenceSettingsPatchSlashJSONBody2 performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties, using the provided PreferenceSettingsPatchSlashJSONBody2
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) MergePreferenceSettingsPatchSlashJSONBody2(v PreferenceSettingsPatchSlashJSONBody2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSettingRange returns the union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as a SettingRange
+func (t PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) AsSettingRange() (SettingRange, error) {
+	var body SettingRange
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSettingRange overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as the provided SettingRange
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) FromSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSettingRange performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties, using the provided SettingRange
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) MergeSettingRange(v SettingRange) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPreferenceSettingsPatchSlashJSONBody4 returns the union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as a PreferenceSettingsPatchSlashJSONBody4
+func (t PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) AsPreferenceSettingsPatchSlashJSONBody4() (PreferenceSettingsPatchSlashJSONBody4, error) {
+	var body PreferenceSettingsPatchSlashJSONBody4
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPreferenceSettingsPatchSlashJSONBody4 overwrites any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties as the provided PreferenceSettingsPatchSlashJSONBody4
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) FromPreferenceSettingsPatchSlashJSONBody4(v PreferenceSettingsPatchSlashJSONBody4) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePreferenceSettingsPatchSlashJSONBody4 performs a merge with any union data inside the PreferenceSettingsPatchSlashJSONBody_AdditionalProperties, using the provided PreferenceSettingsPatchSlashJSONBody4
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) MergePreferenceSettingsPatchSlashJSONBody4(v PreferenceSettingsPatchSlashJSONBody4) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PreferenceSettingsPatchSlashJSONBody_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsMediaSubscriptionsGetTemplate200JSONResponseBodyMediaContainerSubscriptionTemplateMediaSubscriptionSettingDefault0 returns the union data inside the MediaSubscriptionsGetTemplate200JSONResponseBody_MediaContainer_SubscriptionTemplate_MediaSubscription_Setting_Default as a MediaSubscriptionsGetTemplate200JSONResponseBodyMediaContainerSubscriptionTemplateMediaSubscriptionSettingDefault0
 func (t MediaSubscriptionsGetTemplate200JSONResponseBody_MediaContainer_SubscriptionTemplate_MediaSubscription_Setting_Default) AsMediaSubscriptionsGetTemplate200JSONResponseBodyMediaContainerSubscriptionTemplateMediaSubscriptionSettingDefault0() (MediaSubscriptionsGetTemplate200JSONResponseBodyMediaContainerSubscriptionTemplateMediaSubscriptionSettingDefault0, error) {
 	var body MediaSubscriptionsGetTemplate200JSONResponseBodyMediaContainerSubscriptionTemplateMediaSubscriptionSettingDefault0
@@ -22909,6 +24505,38 @@ type ClientInterface interface {
 	//
 	// Corresponds with PUT /:/scrobble (the `PutScrobble` operationId).
 	PutScrobble(ctx context.Context, params *PutScrobbleParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PreferenceSettingsGetSlash Get the server settings
+	//
+	// Get every setting the caller may see, in the order a settings UI presents them. An admin sees all of them; anybody else sees only the few they are allowed to read.
+	//
+	// Corresponds with GET /:/settings (the `PreferenceSettingsGetSlash` operationId).
+	PreferenceSettingsGetSlash(ctx context.Context, params *PreferenceSettingsGetSlashParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PreferenceSettingsPatchSlashWithBody Change server settings
+	//
+	// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+	PreferenceSettingsPatchSlashWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PreferenceSettingsPatchSlash Change server settings
+	//
+	// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+	PreferenceSettingsPatchSlash(ctx context.Context, body PreferenceSettingsPatchSlashJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PreferenceSettingsGetID Get a server setting
+	//
+	// Get a single setting. A setting the caller may not see is answered for in the same way as one that does not exist.
+	//
+	// Corresponds with GET /:/settings/{id} (the `PreferenceSettingsGetID` operationId).
+	PreferenceSettingsGetID(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// TimelinePostSlash Report media timeline
 	//
@@ -23374,7 +25002,7 @@ type ClientInterface interface {
 
 	// LibraryMetadataPostExtras Add to an item's extras
 	//
-	// Add an extra to a metadata item.
+	// Add an extra to a metadata item. The URL is looked up by the legacy agent host, so this returns 503 unless the `AllowLegacyAgents` preference is on or a library uses a legacy agent.
 	//
 	// Corresponds with POST /library/metadata/{ids}/extras (the `LibraryMetadataPostExtras` operationId).
 	LibraryMetadataPostExtras(ctx context.Context, ids string, params *LibraryMetadataPostExtrasParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -23554,6 +25182,7 @@ type ClientInterface interface {
 	// LibraryMetadataGetElement Get an item's artwork, theme, etc
 	//
 	// Get the artwork, thumb, element for a metadata item
+	// An element held at an http or https url is redirected to.  Otherwise it is served only from a file in the item's metadata or upload bundle or in the server's media bundle.
 	//
 	// Corresponds with GET /library/metadata/{ids}/{element}/{timestamp} (the `LibraryMetadataGetElement` operationId).
 	LibraryMetadataGetElement(ctx context.Context, ids string, element LibraryMetadataGetElementParamsElement, timestamp int, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -23772,6 +25401,13 @@ type ClientInterface interface {
 	// Corresponds with GET /library/sections/{sectionId}/audioCodec (the `LibrarySectionGetAudioCodecs` operationId).
 	LibrarySectionGetAudioCodecs(ctx context.Context, sectionID int, params *LibrarySectionGetAudioCodecsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// LibrarySectionGetAudioLanguages Get audio languages in a section
+	//
+	// Get list of distinct audio stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `audioLanguage` on a key matches every stream language that shares its regional tag.
+	//
+	// Corresponds with GET /library/sections/{sectionId}/audioLanguage (the `LibrarySectionGetAudioLanguages` operationId).
+	LibrarySectionGetAudioLanguages(ctx context.Context, sectionID int, params *LibrarySectionGetAudioLanguagesParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// LibrarySectionGetAudioLayouts Get audio layouts in a section
 	//
 	// Get list of distinct audio layouts (e.g. stereo, 5.1, 7.1) found in this library section
@@ -23934,6 +25570,13 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /library/sections/{sectionId}/subtitleCodec (the `LibrarySectionGetSubtitleCodecs` operationId).
 	LibrarySectionGetSubtitleCodecs(ctx context.Context, sectionID int, params *LibrarySectionGetSubtitleCodecsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// LibrarySectionGetSubtitleLanguages Get subtitle languages in a section
+	//
+	// Get list of distinct subtitle stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `subtitleLanguage` on a key matches every stream language that shares its regional tag.
+	//
+	// Corresponds with GET /library/sections/{sectionId}/subtitleLanguage (the `LibrarySectionGetSubtitleLanguages` operationId).
+	LibrarySectionGetSubtitleLanguages(ctx context.Context, sectionID int, params *LibrarySectionGetSubtitleLanguagesParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// LibrarySectionGetVideoCodecs Get video codecs in a section
 	//
@@ -24453,6 +26096,68 @@ type ClientInterface interface {
 	// Corresponds with PUT /media/subscriptions/{subscriptionId}/move (the `MediaSubscriptionsPutSubscriptionMove` operationId).
 	MediaSubscriptionsPutSubscriptionMove(ctx context.Context, subscriptionID int, params *MediaSubscriptionsPutSubscriptionMoveParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// MyPlexDeleteAccount Sign the server out of plex.tv
+	//
+	// Unclaims the server.  It forgets the plex.tv account it was signed in to, along with its certificate and the users the server is shared with, until it is claimed again.
+	//
+	// Corresponds with DELETE /myplex/account (the `MyPlexDeleteAccount` operationId).
+	MyPlexDeleteAccount(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MyPlexGetAccount Get the plex.tv account status
+	//
+	// The server's plex.tv sign-in state and the status of its remote access mapping.
+	//
+	// Remote access is only known to be working when `mappingState` is `mapped`, `mappingError` is empty and `reachabilityPending` is false.  A mapping is reported as soon as it is punched, which happens before plex.tv has been asked whether it can reach the server through it, so the first two conditions alone are also satisfied while the check is still in flight.
+	//
+	// Corresponds with GET /myplex/account (the `MyPlexGetAccount` operationId).
+	MyPlexGetAccount(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MyPlexClaim Claim the server
+	//
+	// Signs an unclaimed server in to the plex.tv account that the claim token was issued to, which makes that account the server's owner.
+	//
+	// Corresponds with POST /myplex/claim (the `MyPlexClaim` operationId).
+	MyPlexClaim(ctx context.Context, params *MyPlexClaimParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MyPlexLaunch Open the server's web app
+	//
+	// What the server's tray app opens in a browser.  Redirects to the web app, unless the server still has to be claimed with a PIN, in which case it answers as `GET /myplex/pinRedirect` does.
+	//
+	// Corresponds with GET /myplex/launch (the `MyPlexLaunch` operationId).
+	MyPlexLaunch(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MyPlexGetPin Get a PIN for claiming the server
+	//
+	// Gets the PIN that plex.tv issued for claiming this unclaimed server.  The first call asks plex.tv for one and answers 503 until it arrives.
+	//
+	// PIN claiming is only available when the `EnablePinAuth` preference is set.  It is set by default on Windows, macOS and WD My Cloud Home, and off everywhere else.
+	//
+	// Corresponds with POST /myplex/pin (the `MyPlexGetPin` operationId).
+	MyPlexGetPin(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MyPlexPinRedirect Go to the plex.tv page that claims the server
+	//
+	// Sends a browser to the plex.tv page that claims this server with its PIN.  Only available when the `EnablePinAuth` preference is set, as for `POST /myplex/pin`.
+	//
+	// Corresponds with GET /myplex/pinRedirect (the `MyPlexPinRedirect` operationId).
+	MyPlexPinRedirect(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MyPlexRefreshFeatures Refresh the server's features
+	//
+	// Fetches the account's features from plex.tv again and waits for the answer.
+	//
+	// Corresponds with PUT /myplex/refreshFeatures (the `MyPlexRefreshFeatures` operationId).
+	MyPlexRefreshFeatures(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// MyPlexRefreshReachability Check remote access again
+	//
+	// Asks plex.tv to check again whether it can reach the server through its remote access mapping.  The check runs in the background, so poll `GET /myplex/account` until `reachabilityPending` is false.  Nothing is checked unless the server is signed in, online and mapped.
+	//
+	// Requests without an `X-Plex-Product` header are refused.
+	//
+	// Corresponds with PUT /myplex/refreshReachability (the `MyPlexRefreshReachability` operationId).
+	MyPlexRefreshReachability(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// ImageTranscode Transcode an image
 	//
 	// Transcode an image, possibly changing format or size
@@ -24470,7 +26175,7 @@ type ClientInterface interface {
 
 	// PlayQueueQueueGetSlash Retrieve a play queue
 	//
-	// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh.
+	// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh. A play queue is only available to the account that owns it and to the server owner; a request that targets another account's play queue answers 404, as for an unknown ID. Items the requesting account cannot access, for example after a library stops being shared with it, are left out of this and every other play queue response. A window reads past them, but only through the items the server has loaded into the queue, so it can come back short until the server loads more of the queue.
 	//
 	// Corresponds with GET /playQueues/{playQueueId} (the `PlayQueueQueueGetSlash` operationId).
 	PlayQueueQueueGetSlash(ctx context.Context, playQueueID int, params *PlayQueueQueueGetSlashParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -24896,6 +26601,78 @@ func (c *Client) PutRate(ctx context.Context, params *PutRateParams, reqEditors 
 // Corresponds with PUT /:/scrobble (the `PutScrobble` operationId).
 func (c *Client) PutScrobble(ctx context.Context, params *PutScrobbleParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPutScrobbleRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PreferenceSettingsGetSlash Get the server settings
+//
+// Get every setting the caller may see, in the order a settings UI presents them. An admin sees all of them; anybody else sees only the few they are allowed to read.
+//
+// Corresponds with GET /:/settings (the `PreferenceSettingsGetSlash` operationId).
+func (c *Client) PreferenceSettingsGetSlash(ctx context.Context, params *PreferenceSettingsGetSlashParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPreferenceSettingsGetSlashRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PreferenceSettingsPatchSlashWithBody Change server settings
+//
+// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+func (c *Client) PreferenceSettingsPatchSlashWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPreferenceSettingsPatchSlashRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PreferenceSettingsPatchSlash Change server settings
+//
+// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+func (c *Client) PreferenceSettingsPatchSlash(ctx context.Context, body PreferenceSettingsPatchSlashJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPreferenceSettingsPatchSlashRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PreferenceSettingsGetID Get a server setting
+//
+// Get a single setting. A setting the caller may not see is answered for in the same way as one that does not exist.
+//
+// Corresponds with GET /:/settings/{id} (the `PreferenceSettingsGetID` operationId).
+func (c *Client) PreferenceSettingsGetID(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPreferenceSettingsGetIDRequest(c.Server, id)
 	if err != nil {
 		return nil, err
 	}
@@ -25971,7 +27748,7 @@ func (c *Client) LibraryMetadataGetExtras(ctx context.Context, ids string, reqEd
 
 // LibraryMetadataPostExtras Add to an item's extras
 //
-// Add an extra to a metadata item.
+// Add an extra to a metadata item. The URL is looked up by the legacy agent host, so this returns 503 unless the `AllowLegacyAgents` preference is on or a library uses a legacy agent.
 //
 // Corresponds with POST /library/metadata/{ids}/extras (the `LibraryMetadataPostExtras` operationId).
 func (c *Client) LibraryMetadataPostExtras(ctx context.Context, ids string, params *LibraryMetadataPostExtrasParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -26400,7 +28177,8 @@ func (c *Client) LibraryMetadataPutElement(ctx context.Context, ids string, elem
 
 // LibraryMetadataGetElement Get an item's artwork, theme, etc
 //
-// # Get the artwork, thumb, element for a metadata item
+// Get the artwork, thumb, element for a metadata item
+// An element held at an http or https url is redirected to.  Otherwise it is served only from a file in the item's metadata or upload bundle or in the server's media bundle.
 //
 // Corresponds with GET /library/metadata/{ids}/{element}/{timestamp} (the `LibraryMetadataGetElement` operationId).
 func (c *Client) LibraryMetadataGetElement(ctx context.Context, ids string, element LibraryMetadataGetElementParamsElement, timestamp int, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -26859,6 +28637,23 @@ func (c *Client) LibrarySectionGetAudioCodecs(ctx context.Context, sectionID int
 	return c.Client.Do(req)
 }
 
+// LibrarySectionGetAudioLanguages Get audio languages in a section
+//
+// Get list of distinct audio stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `audioLanguage` on a key matches every stream language that shares its regional tag.
+//
+// Corresponds with GET /library/sections/{sectionId}/audioLanguage (the `LibrarySectionGetAudioLanguages` operationId).
+func (c *Client) LibrarySectionGetAudioLanguages(ctx context.Context, sectionID int, params *LibrarySectionGetAudioLanguagesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewLibrarySectionGetAudioLanguagesRequest(c.Server, sectionID, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // LibrarySectionGetAudioLayouts Get audio layouts in a section
 //
 // Get list of distinct audio layouts (e.g. stereo, 5.1, 7.1) found in this library section
@@ -27242,6 +29037,23 @@ func (c *Client) LibrarySectionGetSorts(ctx context.Context, sectionID int, reqE
 // Corresponds with GET /library/sections/{sectionId}/subtitleCodec (the `LibrarySectionGetSubtitleCodecs` operationId).
 func (c *Client) LibrarySectionGetSubtitleCodecs(ctx context.Context, sectionID int, params *LibrarySectionGetSubtitleCodecsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewLibrarySectionGetSubtitleCodecsRequest(c.Server, sectionID, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// LibrarySectionGetSubtitleLanguages Get subtitle languages in a section
+//
+// Get list of distinct subtitle stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `subtitleLanguage` on a key matches every stream language that shares its regional tag.
+//
+// Corresponds with GET /library/sections/{sectionId}/subtitleLanguage (the `LibrarySectionGetSubtitleLanguages` operationId).
+func (c *Client) LibrarySectionGetSubtitleLanguages(ctx context.Context, sectionID int, params *LibrarySectionGetSubtitleLanguagesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewLibrarySectionGetSubtitleLanguagesRequest(c.Server, sectionID, params)
 	if err != nil {
 		return nil, err
 	}
@@ -28520,6 +30332,148 @@ func (c *Client) MediaSubscriptionsPutSubscriptionMove(ctx context.Context, subs
 	return c.Client.Do(req)
 }
 
+// MyPlexDeleteAccount Sign the server out of plex.tv
+//
+// Unclaims the server.  It forgets the plex.tv account it was signed in to, along with its certificate and the users the server is shared with, until it is claimed again.
+//
+// Corresponds with DELETE /myplex/account (the `MyPlexDeleteAccount` operationId).
+func (c *Client) MyPlexDeleteAccount(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexDeleteAccountRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// MyPlexGetAccount Get the plex.tv account status
+//
+// The server's plex.tv sign-in state and the status of its remote access mapping.
+//
+// Remote access is only known to be working when `mappingState` is `mapped`, `mappingError` is empty and `reachabilityPending` is false.  A mapping is reported as soon as it is punched, which happens before plex.tv has been asked whether it can reach the server through it, so the first two conditions alone are also satisfied while the check is still in flight.
+//
+// Corresponds with GET /myplex/account (the `MyPlexGetAccount` operationId).
+func (c *Client) MyPlexGetAccount(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexGetAccountRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// MyPlexClaim Claim the server
+//
+// Signs an unclaimed server in to the plex.tv account that the claim token was issued to, which makes that account the server's owner.
+//
+// Corresponds with POST /myplex/claim (the `MyPlexClaim` operationId).
+func (c *Client) MyPlexClaim(ctx context.Context, params *MyPlexClaimParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexClaimRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// MyPlexLaunch Open the server's web app
+//
+// What the server's tray app opens in a browser.  Redirects to the web app, unless the server still has to be claimed with a PIN, in which case it answers as `GET /myplex/pinRedirect` does.
+//
+// Corresponds with GET /myplex/launch (the `MyPlexLaunch` operationId).
+func (c *Client) MyPlexLaunch(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexLaunchRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// MyPlexGetPin Get a PIN for claiming the server
+//
+// Gets the PIN that plex.tv issued for claiming this unclaimed server.  The first call asks plex.tv for one and answers 503 until it arrives.
+//
+// PIN claiming is only available when the `EnablePinAuth` preference is set.  It is set by default on Windows, macOS and WD My Cloud Home, and off everywhere else.
+//
+// Corresponds with POST /myplex/pin (the `MyPlexGetPin` operationId).
+func (c *Client) MyPlexGetPin(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexGetPinRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// MyPlexPinRedirect Go to the plex.tv page that claims the server
+//
+// Sends a browser to the plex.tv page that claims this server with its PIN.  Only available when the `EnablePinAuth` preference is set, as for `POST /myplex/pin`.
+//
+// Corresponds with GET /myplex/pinRedirect (the `MyPlexPinRedirect` operationId).
+func (c *Client) MyPlexPinRedirect(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexPinRedirectRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// MyPlexRefreshFeatures Refresh the server's features
+//
+// Fetches the account's features from plex.tv again and waits for the answer.
+//
+// Corresponds with PUT /myplex/refreshFeatures (the `MyPlexRefreshFeatures` operationId).
+func (c *Client) MyPlexRefreshFeatures(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexRefreshFeaturesRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// MyPlexRefreshReachability Check remote access again
+//
+// Asks plex.tv to check again whether it can reach the server through its remote access mapping.  The check runs in the background, so poll `GET /myplex/account` until `reachabilityPending` is false.  Nothing is checked unless the server is signed in, online and mapped.
+//
+// Requests without an `X-Plex-Product` header are refused.
+//
+// Corresponds with PUT /myplex/refreshReachability (the `MyPlexRefreshReachability` operationId).
+func (c *Client) MyPlexRefreshReachability(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMyPlexRefreshReachabilityRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // ImageTranscode Transcode an image
 //
 // # Transcode an image, possibly changing format or size
@@ -28557,7 +30511,7 @@ func (c *Client) PlayQueuePostSlash(ctx context.Context, params *PlayQueuePostSl
 
 // PlayQueueQueueGetSlash Retrieve a play queue
 //
-// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh.
+// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh. A play queue is only available to the account that owns it and to the server owner; a request that targets another account's play queue answers 404, as for an unknown ID. Items the requesting account cannot access, for example after a library stops being shared with it, are left out of this and every other play queue response. A window reads past them, but only through the items the server has loaded into the queue, so it can come back short until the server loads more of the queue.
 //
 // Corresponds with GET /playQueues/{playQueueId} (the `PlayQueueQueueGetSlash` operationId).
 func (c *Client) PlayQueueQueueGetSlash(ctx context.Context, playQueueID int, params *PlayQueueQueueGetSlashParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -29666,6 +31620,138 @@ func NewPutScrobbleRequest(server string, params *PutScrobbleParams) (*http.Requ
 	}
 
 	req, err := http.NewRequest(http.MethodPut, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPreferenceSettingsGetSlashRequest constructs an http.Request for the PreferenceSettingsGetSlash method
+func NewPreferenceSettingsGetSlashRequest(server string, params *PreferenceSettingsGetSlashParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/:/settings")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "group", params.Group, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "includeMeta", params.IncludeMeta, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPreferenceSettingsPatchSlashRequest calls the generic PreferenceSettingsPatchSlash builder with application/json body
+func NewPreferenceSettingsPatchSlashRequest(server string, body PreferenceSettingsPatchSlashJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPreferenceSettingsPatchSlashRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewPreferenceSettingsPatchSlashRequestWithBody constructs an http.Request for the PreferenceSettingsPatchSlash method, with any body, and a specified content type
+func NewPreferenceSettingsPatchSlashRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/:/settings")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewPreferenceSettingsGetIDRequest constructs an http.Request for the PreferenceSettingsGetID method
+func NewPreferenceSettingsGetIDRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/:/settings/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
 	if err != nil {
 		return nil, err
 	}
@@ -36190,6 +38276,63 @@ func NewLibrarySectionGetAudioCodecsRequest(server string, sectionID int, params
 	return req, nil
 }
 
+// NewLibrarySectionGetAudioLanguagesRequest constructs an http.Request for the LibrarySectionGetAudioLanguages method
+func NewLibrarySectionGetAudioLanguagesRequest(server string, sectionID int, params *LibrarySectionGetAudioLanguagesParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "sectionId", sectionID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "integer", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/library/sections/%s/audioLanguage", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "mediaQuery", params.MediaQuery, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "object", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewLibrarySectionGetAudioLayoutsRequest constructs an http.Request for the LibrarySectionGetAudioLayouts method
 func NewLibrarySectionGetAudioLayoutsRequest(server string, sectionID int, params *LibrarySectionGetAudioLayoutsParams) (*http.Request, error) {
 	var err error
@@ -37334,6 +39477,63 @@ func NewLibrarySectionGetSubtitleCodecsRequest(server string, sectionID int, par
 	}
 
 	operationPath := fmt.Sprintf("/library/sections/%s/subtitleCodec", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "mediaQuery", params.MediaQuery, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "object", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewLibrarySectionGetSubtitleLanguagesRequest constructs an http.Request for the LibrarySectionGetSubtitleLanguages method
+func NewLibrarySectionGetSubtitleLanguagesRequest(server string, sectionID int, params *LibrarySectionGetSubtitleLanguagesParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "sectionId", sectionID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "integer", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/library/sections/%s/subtitleLanguage", pathParam0)
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -40824,6 +43024,245 @@ func NewMediaSubscriptionsPutSubscriptionMoveRequest(server string, subscription
 	return req, nil
 }
 
+// NewMyPlexDeleteAccountRequest constructs an http.Request for the MyPlexDeleteAccount method
+func NewMyPlexDeleteAccountRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/account")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMyPlexGetAccountRequest constructs an http.Request for the MyPlexGetAccount method
+func NewMyPlexGetAccountRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/account")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMyPlexClaimRequest constructs an http.Request for the MyPlexClaim method
+func NewMyPlexClaimRequest(server string, params *MyPlexClaimParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/claim")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "token", params.Token, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMyPlexLaunchRequest constructs an http.Request for the MyPlexLaunch method
+func NewMyPlexLaunchRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/launch")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMyPlexGetPinRequest constructs an http.Request for the MyPlexGetPin method
+func NewMyPlexGetPinRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/pin")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMyPlexPinRedirectRequest constructs an http.Request for the MyPlexPinRedirect method
+func NewMyPlexPinRedirectRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/pinRedirect")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMyPlexRefreshFeaturesRequest constructs an http.Request for the MyPlexRefreshFeatures method
+func NewMyPlexRefreshFeaturesRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/refreshFeatures")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewMyPlexRefreshReachabilityRequest constructs an http.Request for the MyPlexRefreshReachability method
+func NewMyPlexRefreshReachabilityRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/myplex/refreshReachability")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPut, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewImageTranscodeRequest constructs an http.Request for the ImageTranscode method
 func NewImageTranscodeRequest(server string, params *ImageTranscodeParams) (*http.Request, error) {
 	var err error
@@ -41136,6 +43575,14 @@ func NewPlayQueueQueueGetSlashRequest(server string, playQueueID int, params *Pl
 		var rawQueryFragments []string
 
 		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "own", params.Own, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "owner", params.Owner, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
 			return nil, err
 		} else {
 			for _, qp := range strings.Split(queryFrag, "&") {
@@ -44399,6 +46846,42 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with PUT /:/scrobble (the `PutScrobble` operationId).
 	PutScrobbleWithResponse(ctx context.Context, params *PutScrobbleParams, reqEditors ...RequestEditorFn) (*PutScrobbleResponse, error)
 
+	// PreferenceSettingsGetSlashWithResponse Get the server settings
+	//
+	// Get every setting the caller may see, in the order a settings UI presents them. An admin sees all of them; anybody else sees only the few they are allowed to read.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /:/settings (the `PreferenceSettingsGetSlash` operationId).
+	PreferenceSettingsGetSlashWithResponse(ctx context.Context, params *PreferenceSettingsGetSlashParams, reqEditors ...RequestEditorFn) (*PreferenceSettingsGetSlashResponse, error)
+
+	// PreferenceSettingsPatchSlashWithBodyWithResponse Change server settings
+	//
+	// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+	PreferenceSettingsPatchSlashWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PreferenceSettingsPatchSlashResponse, error)
+
+	// PreferenceSettingsPatchSlashWithResponse Change server settings
+	//
+	// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+	PreferenceSettingsPatchSlashWithResponse(ctx context.Context, body PreferenceSettingsPatchSlashJSONRequestBody, reqEditors ...RequestEditorFn) (*PreferenceSettingsPatchSlashResponse, error)
+
+	// PreferenceSettingsGetIDWithResponse Get a server setting
+	//
+	// Get a single setting. A setting the caller may not see is answered for in the same way as one that does not exist.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /:/settings/{id} (the `PreferenceSettingsGetID` operationId).
+	PreferenceSettingsGetIDWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*PreferenceSettingsGetIDResponse, error)
+
 	// TimelinePostSlashWithResponse Report media timeline
 	//
 	// This endpoint is hit during media playback for an item. It must be hit whenever the play state changes, or in the absence of a play state change, in a regular fashion (generally this means every 10 seconds on a LAN/WAN, and every 20 seconds over cellular).
@@ -44983,7 +47466,7 @@ type ClientWithResponsesInterface interface {
 
 	// LibraryMetadataPostExtrasWithResponse Add to an item's extras
 	//
-	// Add an extra to a metadata item.
+	// Add an extra to a metadata item. The URL is looked up by the legacy agent host, so this returns 503 unless the `AllowLegacyAgents` preference is on or a library uses a legacy agent.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -45213,6 +47696,7 @@ type ClientWithResponsesInterface interface {
 	// LibraryMetadataGetElementWithResponse Get an item's artwork, theme, etc
 	//
 	// Get the artwork, thumb, element for a metadata item
+	// An element held at an http or https url is redirected to.  Otherwise it is served only from a file in the item's metadata or upload bundle or in the server's media bundle.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -45479,6 +47963,15 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with GET /library/sections/{sectionId}/audioCodec (the `LibrarySectionGetAudioCodecs` operationId).
 	LibrarySectionGetAudioCodecsWithResponse(ctx context.Context, sectionID int, params *LibrarySectionGetAudioCodecsParams, reqEditors ...RequestEditorFn) (*LibrarySectionGetAudioCodecsResponse, error)
 
+	// LibrarySectionGetAudioLanguagesWithResponse Get audio languages in a section
+	//
+	// Get list of distinct audio stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `audioLanguage` on a key matches every stream language that shares its regional tag.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /library/sections/{sectionId}/audioLanguage (the `LibrarySectionGetAudioLanguages` operationId).
+	LibrarySectionGetAudioLanguagesWithResponse(ctx context.Context, sectionID int, params *LibrarySectionGetAudioLanguagesParams, reqEditors ...RequestEditorFn) (*LibrarySectionGetAudioLanguagesResponse, error)
+
 	// LibrarySectionGetAudioLayoutsWithResponse Get audio layouts in a section
 	//
 	// Get list of distinct audio layouts (e.g. stereo, 5.1, 7.1) found in this library section
@@ -45687,6 +48180,15 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /library/sections/{sectionId}/subtitleCodec (the `LibrarySectionGetSubtitleCodecs` operationId).
 	LibrarySectionGetSubtitleCodecsWithResponse(ctx context.Context, sectionID int, params *LibrarySectionGetSubtitleCodecsParams, reqEditors ...RequestEditorFn) (*LibrarySectionGetSubtitleCodecsResponse, error)
+
+	// LibrarySectionGetSubtitleLanguagesWithResponse Get subtitle languages in a section
+	//
+	// Get list of distinct subtitle stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `subtitleLanguage` on a key matches every stream language that shares its regional tag.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /library/sections/{sectionId}/subtitleLanguage (the `LibrarySectionGetSubtitleLanguages` operationId).
+	LibrarySectionGetSubtitleLanguagesWithResponse(ctx context.Context, sectionID int, params *LibrarySectionGetSubtitleLanguagesParams, reqEditors ...RequestEditorFn) (*LibrarySectionGetSubtitleLanguagesResponse, error)
 
 	// LibrarySectionGetVideoCodecsWithResponse Get video codecs in a section
 	//
@@ -46352,6 +48854,84 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with PUT /media/subscriptions/{subscriptionId}/move (the `MediaSubscriptionsPutSubscriptionMove` operationId).
 	MediaSubscriptionsPutSubscriptionMoveWithResponse(ctx context.Context, subscriptionID int, params *MediaSubscriptionsPutSubscriptionMoveParams, reqEditors ...RequestEditorFn) (*MediaSubscriptionsPutSubscriptionMoveResponse, error)
 
+	// MyPlexDeleteAccountWithResponse Sign the server out of plex.tv
+	//
+	// Unclaims the server.  It forgets the plex.tv account it was signed in to, along with its certificate and the users the server is shared with, until it is claimed again.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with DELETE /myplex/account (the `MyPlexDeleteAccount` operationId).
+	MyPlexDeleteAccountWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexDeleteAccountResponse, error)
+
+	// MyPlexGetAccountWithResponse Get the plex.tv account status
+	//
+	// The server's plex.tv sign-in state and the status of its remote access mapping.
+	//
+	// Remote access is only known to be working when `mappingState` is `mapped`, `mappingError` is empty and `reachabilityPending` is false.  A mapping is reported as soon as it is punched, which happens before plex.tv has been asked whether it can reach the server through it, so the first two conditions alone are also satisfied while the check is still in flight.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /myplex/account (the `MyPlexGetAccount` operationId).
+	MyPlexGetAccountWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexGetAccountResponse, error)
+
+	// MyPlexClaimWithResponse Claim the server
+	//
+	// Signs an unclaimed server in to the plex.tv account that the claim token was issued to, which makes that account the server's owner.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /myplex/claim (the `MyPlexClaim` operationId).
+	MyPlexClaimWithResponse(ctx context.Context, params *MyPlexClaimParams, reqEditors ...RequestEditorFn) (*MyPlexClaimResponse, error)
+
+	// MyPlexLaunchWithResponse Open the server's web app
+	//
+	// What the server's tray app opens in a browser.  Redirects to the web app, unless the server still has to be claimed with a PIN, in which case it answers as `GET /myplex/pinRedirect` does.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /myplex/launch (the `MyPlexLaunch` operationId).
+	MyPlexLaunchWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexLaunchResponse, error)
+
+	// MyPlexGetPinWithResponse Get a PIN for claiming the server
+	//
+	// Gets the PIN that plex.tv issued for claiming this unclaimed server.  The first call asks plex.tv for one and answers 503 until it arrives.
+	//
+	// PIN claiming is only available when the `EnablePinAuth` preference is set.  It is set by default on Windows, macOS and WD My Cloud Home, and off everywhere else.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /myplex/pin (the `MyPlexGetPin` operationId).
+	MyPlexGetPinWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexGetPinResponse, error)
+
+	// MyPlexPinRedirectWithResponse Go to the plex.tv page that claims the server
+	//
+	// Sends a browser to the plex.tv page that claims this server with its PIN.  Only available when the `EnablePinAuth` preference is set, as for `POST /myplex/pin`.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /myplex/pinRedirect (the `MyPlexPinRedirect` operationId).
+	MyPlexPinRedirectWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexPinRedirectResponse, error)
+
+	// MyPlexRefreshFeaturesWithResponse Refresh the server's features
+	//
+	// Fetches the account's features from plex.tv again and waits for the answer.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /myplex/refreshFeatures (the `MyPlexRefreshFeatures` operationId).
+	MyPlexRefreshFeaturesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexRefreshFeaturesResponse, error)
+
+	// MyPlexRefreshReachabilityWithResponse Check remote access again
+	//
+	// Asks plex.tv to check again whether it can reach the server through its remote access mapping.  The check runs in the background, so poll `GET /myplex/account` until `reachabilityPending` is false.  Nothing is checked unless the server is signed in, online and mapped.
+	//
+	// Requests without an `X-Plex-Product` header are refused.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with PUT /myplex/refreshReachability (the `MyPlexRefreshReachability` operationId).
+	MyPlexRefreshReachabilityWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexRefreshReachabilityResponse, error)
+
 	// ImageTranscodeWithResponse Transcode an image
 	//
 	// Transcode an image, possibly changing format or size
@@ -46373,7 +48953,7 @@ type ClientWithResponsesInterface interface {
 
 	// PlayQueueQueueGetSlashWithResponse Retrieve a play queue
 	//
-	// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh.
+	// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh. A play queue is only available to the account that owns it and to the server owner; a request that targets another account's play queue answers 404, as for an unknown ID. Items the requesting account cannot access, for example after a library stops being shared with it, are left out of this and every other play queue response. A window reads past them, but only through the items the server has loaded into the queue, so it can come back short until the server loads more of the queue.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -46823,16 +49403,19 @@ type GetSlashResponse struct {
 			Offset int `json:"offset,omitempty,omitzero"`
 
 			// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-			OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-			Platform                 string `json:"platform,omitempty,omitzero"`
-			PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-			PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-			PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-			ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-			Size                     int    `json:"size,omitempty,omitzero"`
-			StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-			StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-			Sync                     bool   `json:"sync,omitempty,omitzero"`
+			OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+			Platform          string `json:"platform,omitempty,omitzero"`
+			PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+			PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+			PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+			ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+			Size              int    `json:"size,omitempty,omitzero"`
+
+			// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+			StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+			StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+			StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+			Sync                             bool `json:"sync,omitempty,omitzero"`
 
 			// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
 			TotalSize                     int  `json:"totalSize,omitempty,omitzero"`
@@ -46899,16 +49482,19 @@ func (r GetSlashResponse) GetJSON200() *struct {
 		Offset int `json:"offset,omitempty,omitzero"`
 
 		// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-		OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-		Platform                 string `json:"platform,omitempty,omitzero"`
-		PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-		PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-		PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-		ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-		Size                     int    `json:"size,omitempty,omitzero"`
-		StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-		StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-		Sync                     bool   `json:"sync,omitempty,omitzero"`
+		OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+		Platform          string `json:"platform,omitempty,omitzero"`
+		PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+		PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+		PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+		ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+		Size              int    `json:"size,omitempty,omitzero"`
+
+		// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+		StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+		StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+		StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+		Sync                             bool `json:"sync,omitempty,omitzero"`
 
 		// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
 		TotalSize                     int  `json:"totalSize,omitempty,omitzero"`
@@ -47181,6 +49767,143 @@ func (r PutScrobbleResponse) ContentType() string {
 	return ""
 }
 
+type PreferenceSettingsGetSlashResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *MediaContainerWithServerSettings
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PreferenceSettingsGetSlashResponse) GetJSON200() *MediaContainerWithServerSettings {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r PreferenceSettingsGetSlashResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PreferenceSettingsGetSlashResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PreferenceSettingsGetSlashResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PreferenceSettingsGetSlashResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PreferenceSettingsPatchSlashResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *MediaContainerWithServerSettings
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *MediaContainerWithSettingErrors
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *MediaContainerWithSettingErrors
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PreferenceSettingsPatchSlashResponse) GetJSON200() *MediaContainerWithServerSettings {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PreferenceSettingsPatchSlashResponse) GetJSON400() *MediaContainerWithSettingErrors {
+	return r.JSON400
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r PreferenceSettingsPatchSlashResponse) GetJSON500() *MediaContainerWithSettingErrors {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r PreferenceSettingsPatchSlashResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PreferenceSettingsPatchSlashResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PreferenceSettingsPatchSlashResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PreferenceSettingsPatchSlashResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PreferenceSettingsGetIDResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *MediaContainerWithServerSettings
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PreferenceSettingsGetIDResponse) GetJSON200() *MediaContainerWithServerSettings {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r PreferenceSettingsGetIDResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PreferenceSettingsGetIDResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PreferenceSettingsGetIDResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PreferenceSettingsGetIDResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type TimelinePostSlashResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -47232,16 +49955,19 @@ type TimelinePostSlashResponse struct {
 			Offset int `json:"offset,omitempty,omitzero"`
 
 			// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-			OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-			Platform                 string `json:"platform,omitempty,omitzero"`
-			PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-			PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-			PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-			ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-			Size                     int    `json:"size,omitempty,omitzero"`
-			StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-			StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-			Sync                     bool   `json:"sync,omitempty,omitzero"`
+			OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+			Platform          string `json:"platform,omitempty,omitzero"`
+			PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+			PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+			PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+			ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+			Size              int    `json:"size,omitempty,omitzero"`
+
+			// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+			StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+			StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+			StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+			Sync                             bool `json:"sync,omitempty,omitzero"`
 
 			// TerminationCode A code describing why the session was terminated by the server.
 			TerminationCode int `json:"terminationCode,omitempty,omitzero"`
@@ -47320,16 +50046,19 @@ func (r TimelinePostSlashResponse) GetJSON200() *struct {
 		Offset int `json:"offset,omitempty,omitzero"`
 
 		// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-		OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-		Platform                 string `json:"platform,omitempty,omitzero"`
-		PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-		PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-		PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-		ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-		Size                     int    `json:"size,omitempty,omitzero"`
-		StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-		StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-		Sync                     bool   `json:"sync,omitempty,omitzero"`
+		OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+		Platform          string `json:"platform,omitempty,omitzero"`
+		PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+		PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+		PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+		ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+		Size              int    `json:"size,omitempty,omitzero"`
+
+		// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+		StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+		StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+		StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+		Sync                             bool `json:"sync,omitempty,omitzero"`
 
 		// TerminationCode A code describing why the session was terminated by the server.
 		TerminationCode int `json:"terminationCode,omitempty,omitzero"`
@@ -52173,8 +54902,6 @@ type LibrarySectionGetSectionResponse struct {
 			Content          string `json:"content,omitempty,omitzero"`
 			Identifier       string `json:"identifier,omitempty,omitzero"`
 			LibrarySectionID int    `json:"librarySectionID,omitempty,omitzero"`
-			MediaTagPrefix   string `json:"mediaTagPrefix,omitempty,omitzero"`
-			MediaTagVersion  int    `json:"mediaTagVersion,omitempty,omitzero"`
 			Size             int    `json:"size,omitempty,omitzero"`
 			SortAsc          bool   `json:"sortAsc,omitempty,omitzero"`
 			Thumb            string `json:"thumb,omitempty,omitzero"`
@@ -52199,8 +54926,6 @@ func (r LibrarySectionGetSectionResponse) GetJSON200() *struct {
 		Content          string `json:"content,omitempty,omitzero"`
 		Identifier       string `json:"identifier,omitempty,omitzero"`
 		LibrarySectionID int    `json:"librarySectionID,omitempty,omitzero"`
-		MediaTagPrefix   string `json:"mediaTagPrefix,omitempty,omitzero"`
-		MediaTagVersion  int    `json:"mediaTagVersion,omitempty,omitzero"`
 		Size             int    `json:"size,omitempty,omitzero"`
 		SortAsc          bool   `json:"sortAsc,omitempty,omitzero"`
 		Thumb            string `json:"thumb,omitempty,omitzero"`
@@ -52574,6 +55299,71 @@ func (r LibrarySectionGetAudioCodecsResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r LibrarySectionGetAudioCodecsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type LibrarySectionGetAudioLanguagesResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		MediaContainer struct {
+			Directory  []Directory `json:"Directory,omitempty,omitzero"`
+			Identifier string      `json:"identifier,omitempty,omitzero"`
+
+			// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+			Offset int `json:"offset,omitempty,omitzero"`
+			Size   int `json:"size,omitempty,omitzero"`
+
+			// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+			TotalSize int `json:"totalSize,omitempty,omitzero"`
+		} `json:"MediaContainer,omitempty,omitzero"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r LibrarySectionGetAudioLanguagesResponse) GetJSON200() *struct {
+	MediaContainer struct {
+		Directory  []Directory `json:"Directory,omitempty,omitzero"`
+		Identifier string      `json:"identifier,omitempty,omitzero"`
+
+		// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+		Offset int `json:"offset,omitempty,omitzero"`
+		Size   int `json:"size,omitempty,omitzero"`
+
+		// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+		TotalSize int `json:"totalSize,omitempty,omitzero"`
+	} `json:"MediaContainer,omitempty,omitzero"`
+} {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r LibrarySectionGetAudioLanguagesResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r LibrarySectionGetAudioLanguagesResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r LibrarySectionGetAudioLanguagesResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r LibrarySectionGetAudioLanguagesResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -53649,6 +56439,71 @@ func (r LibrarySectionGetSubtitleCodecsResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r LibrarySectionGetSubtitleCodecsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type LibrarySectionGetSubtitleLanguagesResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		MediaContainer struct {
+			Directory  []Directory `json:"Directory,omitempty,omitzero"`
+			Identifier string      `json:"identifier,omitempty,omitzero"`
+
+			// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+			Offset int `json:"offset,omitempty,omitzero"`
+			Size   int `json:"size,omitempty,omitzero"`
+
+			// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+			TotalSize int `json:"totalSize,omitempty,omitzero"`
+		} `json:"MediaContainer,omitempty,omitzero"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r LibrarySectionGetSubtitleLanguagesResponse) GetJSON200() *struct {
+	MediaContainer struct {
+		Directory  []Directory `json:"Directory,omitempty,omitzero"`
+		Identifier string      `json:"identifier,omitempty,omitzero"`
+
+		// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+		Offset int `json:"offset,omitempty,omitzero"`
+		Size   int `json:"size,omitempty,omitzero"`
+
+		// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+		TotalSize int `json:"totalSize,omitempty,omitzero"`
+	} `json:"MediaContainer,omitempty,omitzero"`
+} {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r LibrarySectionGetSubtitleLanguagesResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r LibrarySectionGetSubtitleLanguagesResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r LibrarySectionGetSubtitleLanguagesResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r LibrarySectionGetSubtitleLanguagesResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -56633,13 +59488,16 @@ type GetMediaProvidersResponse struct {
 
 			// Protocols A comma-separated list of default protocols for the provider, which can be:
 			// - `stream`: The provider allows streaming media directly from the provider (e.g. for Vimeo). - `download`: The provider allows downloading media for offline storage, sync, etc. (e.g. Podcasts). - `livetv`: The provider provides live content which is only available on a schedule basis.
-			Protocols                string `json:"protocols,omitempty,omitzero"`
-			PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-			ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-			Size                     int    `json:"size,omitempty,omitzero"`
-			StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-			StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-			Sync                     bool   `json:"sync,omitempty,omitzero"`
+			Protocols         string `json:"protocols,omitempty,omitzero"`
+			PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+			ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+			Size              int    `json:"size,omitempty,omitzero"`
+
+			// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+			StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+			StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+			StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+			Sync                             bool `json:"sync,omitempty,omitzero"`
 
 			// Title The title of the provider.
 			Title string `json:"title,omitempty,omitzero"`
@@ -56719,13 +59577,16 @@ func (r GetMediaProvidersResponse) GetJSON200() *struct {
 
 		// Protocols A comma-separated list of default protocols for the provider, which can be:
 		// - `stream`: The provider allows streaming media directly from the provider (e.g. for Vimeo). - `download`: The provider allows downloading media for offline storage, sync, etc. (e.g. Podcasts). - `livetv`: The provider provides live content which is only available on a schedule basis.
-		Protocols                string `json:"protocols,omitempty,omitzero"`
-		PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-		ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-		Size                     int    `json:"size,omitempty,omitzero"`
-		StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-		StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-		Sync                     bool   `json:"sync,omitempty,omitzero"`
+		Protocols         string `json:"protocols,omitempty,omitzero"`
+		PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+		ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+		Size              int    `json:"size,omitempty,omitzero"`
+
+		// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+		StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+		StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+		StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+		Sync                             bool `json:"sync,omitempty,omitzero"`
 
 		// Title The title of the provider.
 		Title string `json:"title,omitempty,omitzero"`
@@ -58127,6 +60988,336 @@ func (r MediaSubscriptionsPutSubscriptionMoveResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r MediaSubscriptionsPutSubscriptionMoveResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexDeleteAccountResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r MyPlexDeleteAccountResponse) GetJSON200() *struct {
+	MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+} {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexDeleteAccountResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexDeleteAccountResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexDeleteAccountResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexDeleteAccountResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexGetAccountResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r MyPlexGetAccountResponse) GetJSON200() *struct {
+	MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+} {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexGetAccountResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexGetAccountResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexGetAccountResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexGetAccountResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexClaimResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r MyPlexClaimResponse) GetJSON200() *struct {
+	MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+} {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexClaimResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexClaimResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexClaimResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexClaimResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexLaunchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexLaunchResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexLaunchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexLaunchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexLaunchResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexGetPinResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		PIN struct {
+			// ClientID The server's machine identifier.
+			ClientID string `json:"clientID,omitempty,omitzero"`
+
+			// Code The PIN to enter at plex.tv.
+			Code string `json:"code,omitempty,omitzero"`
+			Size int    `json:"size,omitempty,omitzero"`
+		} `json:"PIN,omitempty,omitzero"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r MyPlexGetPinResponse) GetJSON200() *struct {
+	PIN struct {
+		// ClientID The server's machine identifier.
+		ClientID string `json:"clientID,omitempty,omitzero"`
+
+		// Code The PIN to enter at plex.tv.
+		Code string `json:"code,omitempty,omitzero"`
+		Size int    `json:"size,omitempty,omitzero"`
+	} `json:"PIN,omitempty,omitzero"`
+} {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexGetPinResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexGetPinResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexGetPinResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexGetPinResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexPinRedirectResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexPinRedirectResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexPinRedirectResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexPinRedirectResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexPinRedirectResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexRefreshFeaturesResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexRefreshFeaturesResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexRefreshFeaturesResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexRefreshFeaturesResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexRefreshFeaturesResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MyPlexRefreshReachabilityResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+}
+
+// GetBody returns the raw response body bytes
+func (r MyPlexRefreshReachabilityResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MyPlexRefreshReachabilityResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MyPlexRefreshReachabilityResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MyPlexRefreshReachabilityResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -60771,6 +63962,66 @@ func (c *ClientWithResponses) PutScrobbleWithResponse(ctx context.Context, param
 	return ParsePutScrobbleResponse(rsp)
 }
 
+// PreferenceSettingsGetSlashWithResponse Get the server settings
+//
+// Get every setting the caller may see, in the order a settings UI presents them. An admin sees all of them; anybody else sees only the few they are allowed to read.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /:/settings (the `PreferenceSettingsGetSlash` operationId).
+func (c *ClientWithResponses) PreferenceSettingsGetSlashWithResponse(ctx context.Context, params *PreferenceSettingsGetSlashParams, reqEditors ...RequestEditorFn) (*PreferenceSettingsGetSlashResponse, error) {
+	rsp, err := c.PreferenceSettingsGetSlash(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePreferenceSettingsGetSlashResponse(rsp)
+}
+
+// PreferenceSettingsPatchSlashWithBodyWithResponse Change server settings
+//
+// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+func (c *ClientWithResponses) PreferenceSettingsPatchSlashWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PreferenceSettingsPatchSlashResponse, error) {
+	rsp, err := c.PreferenceSettingsPatchSlashWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePreferenceSettingsPatchSlashResponse(rsp)
+}
+
+// PreferenceSettingsPatchSlashWithResponse Change server settings
+//
+// Change a batch of settings, all of them or none of them. The values are judged together, so a setting may take a value that only stands because of what another setting in the same batch is being set to. Only the settings a GET would show an admin as the request arrives can be changed, and the protected ones not even then. That includes a setting whose `DependsOn` rules do not hold, so a batch can change one together with the settings its rules name. A setting sent with a `Limitation` is turned down as `limited`. Setting a value a setting already holds is not an error.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /:/settings (the `PreferenceSettingsPatchSlash` operationId).
+func (c *ClientWithResponses) PreferenceSettingsPatchSlashWithResponse(ctx context.Context, body PreferenceSettingsPatchSlashJSONRequestBody, reqEditors ...RequestEditorFn) (*PreferenceSettingsPatchSlashResponse, error) {
+	rsp, err := c.PreferenceSettingsPatchSlash(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePreferenceSettingsPatchSlashResponse(rsp)
+}
+
+// PreferenceSettingsGetIDWithResponse Get a server setting
+//
+// Get a single setting. A setting the caller may not see is answered for in the same way as one that does not exist.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /:/settings/{id} (the `PreferenceSettingsGetID` operationId).
+func (c *ClientWithResponses) PreferenceSettingsGetIDWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*PreferenceSettingsGetIDResponse, error) {
+	rsp, err := c.PreferenceSettingsGetID(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePreferenceSettingsGetIDResponse(rsp)
+}
+
 // TimelinePostSlashWithResponse Report media timeline
 //
 // This endpoint is hit during media playback for an item. It must be hit whenever the play state changes, or in the absence of a play state change, in a regular fashion (generally this means every 10 seconds on a LAN/WAN, and every 20 seconds over cellular).
@@ -61716,7 +64967,7 @@ func (c *ClientWithResponses) LibraryMetadataGetExtrasWithResponse(ctx context.C
 
 // LibraryMetadataPostExtrasWithResponse Add to an item's extras
 //
-// Add an extra to a metadata item.
+// Add an extra to a metadata item. The URL is looked up by the legacy agent host, so this returns 503 unless the `AllowLegacyAgents` preference is on or a library uses a legacy agent.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -62095,7 +65346,8 @@ func (c *ClientWithResponses) LibraryMetadataPutElementWithResponse(ctx context.
 
 // LibraryMetadataGetElementWithResponse Get an item's artwork, theme, etc
 //
-// # Get the artwork, thumb, element for a metadata item
+// Get the artwork, thumb, element for a metadata item
+// An element held at an http or https url is redirected to.  Otherwise it is served only from a file in the item's metadata or upload bundle or in the server's media bundle.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -62506,6 +65758,21 @@ func (c *ClientWithResponses) LibrarySectionGetAudioCodecsWithResponse(ctx conte
 	return ParseLibrarySectionGetAudioCodecsResponse(rsp)
 }
 
+// LibrarySectionGetAudioLanguagesWithResponse Get audio languages in a section
+//
+// Get list of distinct audio stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `audioLanguage` on a key matches every stream language that shares its regional tag.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /library/sections/{sectionId}/audioLanguage (the `LibrarySectionGetAudioLanguages` operationId).
+func (c *ClientWithResponses) LibrarySectionGetAudioLanguagesWithResponse(ctx context.Context, sectionID int, params *LibrarySectionGetAudioLanguagesParams, reqEditors ...RequestEditorFn) (*LibrarySectionGetAudioLanguagesResponse, error) {
+	rsp, err := c.LibrarySectionGetAudioLanguages(ctx, sectionID, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLibrarySectionGetAudioLanguagesResponse(rsp)
+}
+
 // LibrarySectionGetAudioLayoutsWithResponse Get audio layouts in a section
 //
 // Get list of distinct audio layouts (e.g. stereo, 5.1, 7.1) found in this library section
@@ -62851,6 +66118,21 @@ func (c *ClientWithResponses) LibrarySectionGetSubtitleCodecsWithResponse(ctx co
 		return nil, err
 	}
 	return ParseLibrarySectionGetSubtitleCodecsResponse(rsp)
+}
+
+// LibrarySectionGetSubtitleLanguagesWithResponse Get subtitle languages in a section
+//
+// Get list of distinct subtitle stream languages found in this library section, sorted by title. Each language is listed once, keyed by its regional tag: a stream language without a region is listed under its likely region, so streams tagged `en` and `en-US` share the `en-US` entry while `en-CA` has its own. Filtering with `subtitleLanguage` on a key matches every stream language that shares its regional tag.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /library/sections/{sectionId}/subtitleLanguage (the `LibrarySectionGetSubtitleLanguages` operationId).
+func (c *ClientWithResponses) LibrarySectionGetSubtitleLanguagesWithResponse(ctx context.Context, sectionID int, params *LibrarySectionGetSubtitleLanguagesParams, reqEditors ...RequestEditorFn) (*LibrarySectionGetSubtitleLanguagesResponse, error) {
+	rsp, err := c.LibrarySectionGetSubtitleLanguages(ctx, sectionID, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLibrarySectionGetSubtitleLanguagesResponse(rsp)
 }
 
 // LibrarySectionGetVideoCodecsWithResponse Get video codecs in a section
@@ -63967,6 +67249,132 @@ func (c *ClientWithResponses) MediaSubscriptionsPutSubscriptionMoveWithResponse(
 	return ParseMediaSubscriptionsPutSubscriptionMoveResponse(rsp)
 }
 
+// MyPlexDeleteAccountWithResponse Sign the server out of plex.tv
+//
+// Unclaims the server.  It forgets the plex.tv account it was signed in to, along with its certificate and the users the server is shared with, until it is claimed again.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /myplex/account (the `MyPlexDeleteAccount` operationId).
+func (c *ClientWithResponses) MyPlexDeleteAccountWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexDeleteAccountResponse, error) {
+	rsp, err := c.MyPlexDeleteAccount(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexDeleteAccountResponse(rsp)
+}
+
+// MyPlexGetAccountWithResponse Get the plex.tv account status
+//
+// The server's plex.tv sign-in state and the status of its remote access mapping.
+//
+// Remote access is only known to be working when `mappingState` is `mapped`, `mappingError` is empty and `reachabilityPending` is false.  A mapping is reported as soon as it is punched, which happens before plex.tv has been asked whether it can reach the server through it, so the first two conditions alone are also satisfied while the check is still in flight.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /myplex/account (the `MyPlexGetAccount` operationId).
+func (c *ClientWithResponses) MyPlexGetAccountWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexGetAccountResponse, error) {
+	rsp, err := c.MyPlexGetAccount(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexGetAccountResponse(rsp)
+}
+
+// MyPlexClaimWithResponse Claim the server
+//
+// Signs an unclaimed server in to the plex.tv account that the claim token was issued to, which makes that account the server's owner.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /myplex/claim (the `MyPlexClaim` operationId).
+func (c *ClientWithResponses) MyPlexClaimWithResponse(ctx context.Context, params *MyPlexClaimParams, reqEditors ...RequestEditorFn) (*MyPlexClaimResponse, error) {
+	rsp, err := c.MyPlexClaim(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexClaimResponse(rsp)
+}
+
+// MyPlexLaunchWithResponse Open the server's web app
+//
+// What the server's tray app opens in a browser.  Redirects to the web app, unless the server still has to be claimed with a PIN, in which case it answers as `GET /myplex/pinRedirect` does.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /myplex/launch (the `MyPlexLaunch` operationId).
+func (c *ClientWithResponses) MyPlexLaunchWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexLaunchResponse, error) {
+	rsp, err := c.MyPlexLaunch(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexLaunchResponse(rsp)
+}
+
+// MyPlexGetPinWithResponse Get a PIN for claiming the server
+//
+// Gets the PIN that plex.tv issued for claiming this unclaimed server.  The first call asks plex.tv for one and answers 503 until it arrives.
+//
+// PIN claiming is only available when the `EnablePinAuth` preference is set.  It is set by default on Windows, macOS and WD My Cloud Home, and off everywhere else.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /myplex/pin (the `MyPlexGetPin` operationId).
+func (c *ClientWithResponses) MyPlexGetPinWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexGetPinResponse, error) {
+	rsp, err := c.MyPlexGetPin(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexGetPinResponse(rsp)
+}
+
+// MyPlexPinRedirectWithResponse Go to the plex.tv page that claims the server
+//
+// Sends a browser to the plex.tv page that claims this server with its PIN.  Only available when the `EnablePinAuth` preference is set, as for `POST /myplex/pin`.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /myplex/pinRedirect (the `MyPlexPinRedirect` operationId).
+func (c *ClientWithResponses) MyPlexPinRedirectWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexPinRedirectResponse, error) {
+	rsp, err := c.MyPlexPinRedirect(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexPinRedirectResponse(rsp)
+}
+
+// MyPlexRefreshFeaturesWithResponse Refresh the server's features
+//
+// Fetches the account's features from plex.tv again and waits for the answer.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /myplex/refreshFeatures (the `MyPlexRefreshFeatures` operationId).
+func (c *ClientWithResponses) MyPlexRefreshFeaturesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexRefreshFeaturesResponse, error) {
+	rsp, err := c.MyPlexRefreshFeatures(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexRefreshFeaturesResponse(rsp)
+}
+
+// MyPlexRefreshReachabilityWithResponse Check remote access again
+//
+// Asks plex.tv to check again whether it can reach the server through its remote access mapping.  The check runs in the background, so poll `GET /myplex/account` until `reachabilityPending` is false.  Nothing is checked unless the server is signed in, online and mapped.
+//
+// Requests without an `X-Plex-Product` header are refused.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /myplex/refreshReachability (the `MyPlexRefreshReachability` operationId).
+func (c *ClientWithResponses) MyPlexRefreshReachabilityWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MyPlexRefreshReachabilityResponse, error) {
+	rsp, err := c.MyPlexRefreshReachability(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMyPlexRefreshReachabilityResponse(rsp)
+}
+
 // ImageTranscodeWithResponse Transcode an image
 //
 // # Transcode an image, possibly changing format or size
@@ -64000,7 +67408,7 @@ func (c *ClientWithResponses) PlayQueuePostSlashWithResponse(ctx context.Context
 
 // PlayQueueQueueGetSlashWithResponse Retrieve a play queue
 //
-// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh.
+// Retrieves the play queue, centered at current item. This can be treated as a regular container by play queue-oblivious clients, but they may wish to request a large window onto the queue since they won't know to refresh. A play queue is only available to the account that owns it and to the server owner; a request that targets another account's play queue answers 404, as for an unknown ID. Items the requesting account cannot access, for example after a library stops being shared with it, are left out of this and every other play queue response. A window reads past them, but only through the items the server has loaded into the queue, so it can come back short until the server loads more of the queue.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -64730,16 +68138,19 @@ func ParseGetSlashResponse(rsp *http.Response) (*GetSlashResponse, error) {
 				Offset int `json:"offset,omitempty,omitzero"`
 
 				// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-				OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-				Platform                 string `json:"platform,omitempty,omitzero"`
-				PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-				PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-				PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-				ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-				Size                     int    `json:"size,omitempty,omitzero"`
-				StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-				StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-				Sync                     bool   `json:"sync,omitempty,omitzero"`
+				OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+				Platform          string `json:"platform,omitempty,omitzero"`
+				PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+				PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+				PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+				ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+				Size              int    `json:"size,omitempty,omitzero"`
+
+				// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+				StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+				StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+				StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+				Sync                             bool `json:"sync,omitempty,omitzero"`
 
 				// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
 				TotalSize                     int  `json:"totalSize,omitempty,omitzero"`
@@ -64888,6 +68299,98 @@ func ParsePutScrobbleResponse(rsp *http.Response) (*PutScrobbleResponse, error) 
 	return response, nil
 }
 
+// ParsePreferenceSettingsGetSlashResponse parses an HTTP response from a PreferenceSettingsGetSlashWithResponse call
+func ParsePreferenceSettingsGetSlashResponse(rsp *http.Response) (*PreferenceSettingsGetSlashResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PreferenceSettingsGetSlashResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest MediaContainerWithServerSettings
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePreferenceSettingsPatchSlashResponse parses an HTTP response from a PreferenceSettingsPatchSlashWithResponse call
+func ParsePreferenceSettingsPatchSlashResponse(rsp *http.Response) (*PreferenceSettingsPatchSlashResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PreferenceSettingsPatchSlashResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest MediaContainerWithServerSettings
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest MediaContainerWithSettingErrors
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest MediaContainerWithSettingErrors
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePreferenceSettingsGetIDResponse parses an HTTP response from a PreferenceSettingsGetIDWithResponse call
+func ParsePreferenceSettingsGetIDResponse(rsp *http.Response) (*PreferenceSettingsGetIDResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PreferenceSettingsGetIDResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest MediaContainerWithServerSettings
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseTimelinePostSlashResponse parses an HTTP response from a TimelinePostSlashWithResponse call
 func ParseTimelinePostSlashResponse(rsp *http.Response) (*TimelinePostSlashResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -64950,16 +68453,19 @@ func ParseTimelinePostSlashResponse(rsp *http.Response) (*TimelinePostSlashRespo
 				Offset int `json:"offset,omitempty,omitzero"`
 
 				// OwnerFeatures A comma-separated list of features which are enabled for the server owner
-				OwnerFeatures            string `json:"ownerFeatures,omitempty,omitzero"`
-				Platform                 string `json:"platform,omitempty,omitzero"`
-				PlatformVersion          string `json:"platformVersion,omitempty,omitzero"`
-				PluginHost               bool   `json:"pluginHost,omitempty,omitzero"`
-				PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-				ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-				Size                     int    `json:"size,omitempty,omitzero"`
-				StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-				StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-				Sync                     bool   `json:"sync,omitempty,omitzero"`
+				OwnerFeatures     string `json:"ownerFeatures,omitempty,omitzero"`
+				Platform          string `json:"platform,omitempty,omitzero"`
+				PlatformVersion   string `json:"platformVersion,omitempty,omitzero"`
+				PluginHost        bool   `json:"pluginHost,omitempty,omitzero"`
+				PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+				ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+				Size              int    `json:"size,omitempty,omitzero"`
+
+				// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+				StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+				StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+				StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+				Sync                             bool `json:"sync,omitempty,omitzero"`
 
 				// TerminationCode A code describing why the session was terminated by the server.
 				TerminationCode int `json:"terminationCode,omitempty,omitzero"`
@@ -67961,8 +71467,6 @@ func ParseLibrarySectionGetSectionResponse(rsp *http.Response) (*LibrarySectionG
 				Content          string `json:"content,omitempty,omitzero"`
 				Identifier       string `json:"identifier,omitempty,omitzero"`
 				LibrarySectionID int    `json:"librarySectionID,omitempty,omitzero"`
-				MediaTagPrefix   string `json:"mediaTagPrefix,omitempty,omitzero"`
-				MediaTagVersion  int    `json:"mediaTagVersion,omitempty,omitzero"`
 				Size             int    `json:"size,omitempty,omitzero"`
 				SortAsc          bool   `json:"sortAsc,omitempty,omitzero"`
 				Thumb            string `json:"thumb,omitempty,omitzero"`
@@ -68162,6 +71666,44 @@ func ParseLibrarySectionGetAudioCodecsResponse(rsp *http.Response) (*LibrarySect
 	}
 
 	response := &LibrarySectionGetAudioCodecsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			MediaContainer struct {
+				Directory  []Directory `json:"Directory,omitempty,omitzero"`
+				Identifier string      `json:"identifier,omitempty,omitzero"`
+
+				// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+				Offset int `json:"offset,omitempty,omitzero"`
+				Size   int `json:"size,omitempty,omitzero"`
+
+				// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+				TotalSize int `json:"totalSize,omitempty,omitzero"`
+			} `json:"MediaContainer,omitempty,omitzero"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseLibrarySectionGetAudioLanguagesResponse parses an HTTP response from a LibrarySectionGetAudioLanguagesWithResponse call
+func ParseLibrarySectionGetAudioLanguagesResponse(rsp *http.Response) (*LibrarySectionGetAudioLanguagesResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &LibrarySectionGetAudioLanguagesResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -68822,6 +72364,44 @@ func ParseLibrarySectionGetSubtitleCodecsResponse(rsp *http.Response) (*LibraryS
 	}
 
 	response := &LibrarySectionGetSubtitleCodecsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			MediaContainer struct {
+				Directory  []Directory `json:"Directory,omitempty,omitzero"`
+				Identifier string      `json:"identifier,omitempty,omitzero"`
+
+				// Offset The offset of where this container page starts among the total objects available.  Also provided in the X-Plex-Container-Start header
+				Offset int `json:"offset,omitempty,omitzero"`
+				Size   int `json:"size,omitempty,omitzero"`
+
+				// TotalSize The total size of objects available.  Also provided in the X-Plex-Container-Total-Size header
+				TotalSize int `json:"totalSize,omitempty,omitzero"`
+			} `json:"MediaContainer,omitempty,omitzero"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseLibrarySectionGetSubtitleLanguagesResponse parses an HTTP response from a LibrarySectionGetSubtitleLanguagesWithResponse call
+func ParseLibrarySectionGetSubtitleLanguagesResponse(rsp *http.Response) (*LibrarySectionGetSubtitleLanguagesResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &LibrarySectionGetSubtitleLanguagesResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -70923,13 +74503,16 @@ func ParseGetMediaProvidersResponse(rsp *http.Response) (*GetMediaProvidersRespo
 
 				// Protocols A comma-separated list of default protocols for the provider, which can be:
 				// - `stream`: The provider allows streaming media directly from the provider (e.g. for Vimeo). - `download`: The provider allows downloading media for offline storage, sync, etc. (e.g. Podcasts). - `livetv`: The provider provides live content which is only available on a schedule basis.
-				Protocols                string `json:"protocols,omitempty,omitzero"`
-				PushNotifications        bool   `json:"pushNotifications,omitempty,omitzero"`
-				ReadOnlyLibraries        bool   `json:"readOnlyLibraries,omitempty,omitzero"`
-				Size                     int    `json:"size,omitempty,omitzero"`
-				StreamingBrainABRVersion int    `json:"streamingBrainABRVersion,omitempty,omitzero"`
-				StreamingBrainVersion    int    `json:"streamingBrainVersion,omitempty,omitzero"`
-				Sync                     bool   `json:"sync,omitempty,omitzero"`
+				Protocols         string `json:"protocols,omitempty,omitzero"`
+				PushNotifications bool   `json:"pushNotifications,omitempty,omitzero"`
+				ReadOnlyLibraries bool   `json:"readOnlyLibraries,omitempty,omitzero"`
+				Size              int    `json:"size,omitempty,omitzero"`
+
+				// StreamDisplayTitleIncludesFormat Whether a stream's displayTitle names its format, as in "4K HLG (HEVC Main 10)" rather than "4K HLG". This varies by X-Plex-Product. Clients that are not sent the format have to compose it themselves. Omitted rather than sent as false when it does not apply.
+				StreamDisplayTitleIncludesFormat bool `json:"streamDisplayTitleIncludesFormat,omitempty,omitzero"`
+				StreamingBrainABRVersion         int  `json:"streamingBrainABRVersion,omitempty,omitzero"`
+				StreamingBrainVersion            int  `json:"streamingBrainVersion,omitempty,omitzero"`
+				Sync                             bool `json:"sync,omitempty,omitzero"`
 
 				// Title The title of the provider.
 				Title string `json:"title,omitempty,omitzero"`
@@ -71790,6 +75373,204 @@ func ParseMediaSubscriptionsPutSubscriptionMoveResponse(rsp *http.Response) (*Me
 		}
 		response.JSON200 = &dest
 
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexDeleteAccountResponse parses an HTTP response from a MyPlexDeleteAccountWithResponse call
+func ParseMyPlexDeleteAccountResponse(rsp *http.Response) (*MyPlexDeleteAccountResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexDeleteAccountResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexGetAccountResponse parses an HTTP response from a MyPlexGetAccountWithResponse call
+func ParseMyPlexGetAccountResponse(rsp *http.Response) (*MyPlexGetAccountResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexGetAccountResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexClaimResponse parses an HTTP response from a MyPlexClaimWithResponse call
+func ParseMyPlexClaimResponse(rsp *http.Response) (*MyPlexClaimResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexClaimResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			MyPlex MyPlexAccount `json:"MyPlex,omitempty,omitzero"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case rsp.StatusCode == 400:
+		break // No content-type
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case rsp.StatusCode == 500:
+		break // No content-type
+
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexLaunchResponse parses an HTTP response from a MyPlexLaunchWithResponse call
+func ParseMyPlexLaunchResponse(rsp *http.Response) (*MyPlexLaunchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexLaunchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexGetPinResponse parses an HTTP response from a MyPlexGetPinWithResponse call
+func ParseMyPlexGetPinResponse(rsp *http.Response) (*MyPlexGetPinResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexGetPinResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			PIN struct {
+				// ClientID The server's machine identifier.
+				ClientID string `json:"clientID,omitempty,omitzero"`
+
+				// Code The PIN to enter at plex.tv.
+				Code string `json:"code,omitempty,omitzero"`
+				Size int    `json:"size,omitempty,omitzero"`
+			} `json:"PIN,omitempty,omitzero"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case rsp.StatusCode == 503:
+		break // No content-type
+
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexPinRedirectResponse parses an HTTP response from a MyPlexPinRedirectWithResponse call
+func ParseMyPlexPinRedirectResponse(rsp *http.Response) (*MyPlexPinRedirectResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexPinRedirectResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexRefreshFeaturesResponse parses an HTTP response from a MyPlexRefreshFeaturesWithResponse call
+func ParseMyPlexRefreshFeaturesResponse(rsp *http.Response) (*MyPlexRefreshFeaturesResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexRefreshFeaturesResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	return response, nil
+}
+
+// ParseMyPlexRefreshReachabilityResponse parses an HTTP response from a MyPlexRefreshReachabilityWithResponse call
+func ParseMyPlexRefreshReachabilityResponse(rsp *http.Response) (*MyPlexRefreshReachabilityResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MyPlexRefreshReachabilityResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
 	}
 
 	return response, nil
